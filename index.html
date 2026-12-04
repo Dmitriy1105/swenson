@@ -101,6 +101,20 @@ th{font-weight:750}
 .side-area-button.active{background:var(--navy);color:white}
 .side-card h4{font-size:.9rem;color:var(--muted);margin:18px 0 7px}
 #stairsNav[hidden],#roofNav[hidden]{display:none!important}
+
+#stairsPanel .table-wrap{overflow-x:auto}
+#stairsPanel .formula{font-size:1rem;line-height:1.65}
+#stairsPanel figure.diagram img{display:block;width:100%;height:auto;cursor:zoom-in}
+#stairsPanel .calculator{background:#f8fbfe;border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+#stairsPanel .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#stairsPanel .calc-field label{display:block;font-weight:700;color:var(--navy);font-size:.9rem;margin-bottom:6px}
+#stairsPanel .calc-field input{width:100%;min-width:0;border:1px solid #b9c9d8;border-radius:8px;padding:11px;background:#fff;color:var(--ink);font:inherit}
+#stairsPanel .calc-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+#stairsPanel .calc-result{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+#stairsPanel .calc-result span{display:block;color:var(--muted);font-size:.84rem}
+#stairsPanel .calc-result strong{display:block;color:var(--navy);font-size:1.12rem;font-variant-numeric:tabular-nums}
+@media(max-width:700px){#stairsPanel .calc-grid{grid-template-columns:1fr}#stairsPanel .calc-results{grid-template-columns:1fr 1fr}}
+@media print{#stairsPanel .calculator{background:#fff}#stairsPanel .calc-field input{border:0;border-bottom:1px solid #777}}
 </style>
 </head>
 <body>
@@ -460,31 +474,74 @@ th{font-weight:750}
 </section>
 </div>
 <section id="stairsPanel" class="area-panel" role="tabpanel" aria-labelledby="stairsTab" hidden>
- <span class="tag">Отдельное направление · лестницы</span>
+ <span class="tag">Практическое руководство · метрическая система</span>
  <h2>Лестницы — расчёт и разметка косоуров</h2>
- <p>Этот раздел посвящён применению угольника SWENSON при разметке деревянных лестниц. Он подготовлен по соответствующей части Swanson’s Little Blue Book — <i>Stairway Layout and Design</i>.</p>
- <div class="notice"><strong>Важно.</strong> Раздел о лестницах отделён от кровельного раздела. Здесь будут рассмотрены геометрия лестницы, расчёт ступеней и перенос размеров на косоур. Все числовые примеры и таблицы должны быть заново проверены и представлены в метрической системе.</div>
- <h3>Содержание раздела</h3>
- <div class="grid">
-  <div class="tile"><b>1. Устройство лестницы</b>Общая высота, горизонтальная длина, подступенок, проступь, косоур и площадка.</div>
-  <div class="tile"><b>2. Расчёт ступеней</b>Определение числа подступенков, высоты каждого подступенка и ширины проступи.</div>
-  <div class="tile"><b>3. Разметка косоура</b>Настройка угольника, повторение разметки ступеней и контроль линий реза.</div>
-  <div class="tile"><b>4. Верхний и нижний узлы</b>Учёт толщины чистового пола, ступеней и опорных элементов.</div>
-  <div class="tile"><b>5. Площадки и повороты</b>Прямые лестницы, промежуточные площадки и забежные ступени.</div>
-  <div class="tile"><b>6. Метрические примеры</b>Пересчитанные задачи, таблицы и контрольные расчёты в миллиметрах и метрах.</div>
- </div>
- <h3>Термины</h3>
- <table><thead><tr><th>Английский термин</th><th>Русское обозначение</th></tr></thead><tbody>
- <tr><td>Stairway / Stair</td><td>Лестница</td></tr>
- <tr><td>Riser</td><td>Подступенок</td></tr>
- <tr><td>Tread</td><td>Проступь (горизонтальная поверхность ступени)</td></tr>
- <tr><td>Stringer</td><td>Косоур</td></tr>
- <tr><td>Landing</td><td>Лестничная площадка</td></tr>
- <tr><td>Winder</td><td>Забежная ступень</td></tr>
- <tr><td>Total Rise</td><td>Общая высота подъёма</td></tr>
- <tr><td>Total Run</td><td>Общая горизонтальная длина лестницы</td></tr>
- </tbody></table>
- <p class="small">Числовые рекомендации оригинального руководства не следует автоматически считать действующими строительными нормами. При подготовке практических примеров необходимо отдельно учитывать местные требования к безопасности лестниц.</p>
+ <p>Раздел посвящён применению угольника SWENSON при разметке лестниц. Он следует тематике главы <i>Stairway Layout and Design</i> из Swanson’s Little Blue Book. Исторические рекомендации оригинала отделены от геометрических формул и редакционных пояснений.</p>
+ <div class="notice"><strong>Ограничения.</strong> Приведённые формулы рассчитывают геометрию прямого марша, но не заменяют проектирование несущих узлов и проверку местных строительных норм. Перед изготовлением проверьте требования к высоте и глубине ступеней, ширине марша, ограждениям, поручням и просвету над лестницей.</div>
+ <section id="stair-terms">
+  <h3>1. Основные элементы лестницы</h3>
+  <p><b>Общая высота подъёма H</b> — расстояние между чистыми полами нижнего и верхнего этажей. <b>Подступенок h</b> — вертикальная высота между соседними уровнями ступеней. <b>Проступь b</b> — горизонтальный шаг между соседними подступенками. <b>Косоур</b> — наклонная несущая доска, в которой выполняют повторяющиеся вырезы под ступени.</p>
+  <figure class="diagram"><img src="assets/stairs/stairs-basics.png" alt="Основные элементы лестницы: общая высота, горизонтальная длина, подступенок, проступь и косоур" loading="lazy"><figcaption>Основные элементы прямого лестничного марша. Нажмите на изображение для увеличения.</figcaption></figure>
+  <div class="table-wrap"><table><thead><tr><th>Термин</th><th>Русское обозначение</th><th>Смысл</th></tr></thead><tbody>
+   <tr><td>Total rise</td><td>Общая высота подъёма</td><td>Между чистыми уровнями этажей</td></tr><tr><td>Total run</td><td>Общая горизонтальная длина</td><td>Сумма горизонтальных шагов марша</td></tr><tr><td>Riser</td><td>Подступенок</td><td>Вертикальная часть или размер ступени</td></tr><tr><td>Tread</td><td>Проступь</td><td>Горизонтальная поверхность ступени</td></tr><tr><td>Stringer</td><td>Косоур</td><td>Наклонная несущая доска</td></tr><tr><td>Landing</td><td>Площадка</td><td>Горизонтальный участок между маршами</td></tr><tr><td>Winder</td><td>Забежная ступень</td><td>Ступень переменной ширины на повороте</td></tr><tr><td>Nosing</td><td>Носик ступени</td><td>Выступ передней кромки проступи</td></tr><tr><td>Layout bar</td><td>Разметочная планка</td><td>Оснастка Swanson для повторяемой разметки</td></tr>
+  </tbody></table></div>
+ </section>
+ <section id="stair-calculation">
+  <h3>2. Расчёт прямого лестничного марша</h3>
+  <p>Измерьте высоту между чистыми полами H. Выберите целое число подступенков n и вычислите одинаковую высоту каждого. В типовой схеме, где пол верхнего этажа служит последней горизонтальной поверхностью, число отдельных проступей на одну меньше числа подступенков.</p>
+  <div class="formula">h = H / n <span class="small">высота одного подступенка</span></div>
+  <div class="formula">N = n − 1; &nbsp; B = b × N <span class="small">число проступей и горизонтальная длина марша</span></div>
+  <div class="formula">L = √(H² + B²) <span class="small">геометрическая длина между крайними точками, без припусков на опирание и запилы</span></div>
+  <div class="formula">α<sub>ступени</sub> = arctan(h / b); &nbsp; α<sub>марша</sub> = arctan(H / B)</div>
+  <p>Углы по одной ступени и по общим габаритам могут немного различаться из-за разного числа подступенков и проступей. Не следует считать их взаимозаменяемыми.</p>
+  <figure class="diagram"><img src="assets/stairs/stair-calculation.png" alt="Алгоритм расчёта лестницы с метрическими формулами" loading="lazy"><figcaption>Порядок расчёта прямого марша. Пример на рисунке — иллюстрация алгоритма; проверяйте значения по формулам ниже.</figcaption></figure>
+  <h4>Эмпирические правила из Swanson’s Little Blue Book</h4>
+  <p>В оригинале приведены практические соотношения размеров ступени. Пересчёт выполнен по коэффициенту 25,4 мм на дюйм. Эти правила передают содержание книги, но не являются действующими нормами.</p>
+  <div class="table-wrap"><table><thead><tr><th>Правило оригинала</th><th>Метрический пересчёт</th></tr></thead><tbody>
+   <tr><td>Подъём + проступь = 17–18″</td><td>431,8–457,2 мм</td></tr><tr><td>2 × подъём + проступь = 24–25″</td><td>609,6–635,0 мм</td></tr><tr><td>Подъём × проступь = 72–76 кв. дюймов</td><td>46 452–49 032 мм²</td></tr>
+  </tbody></table></div>
+  <p>Оригинал также приводит пример с общей высотой 95″ и 13 подступенками. Пересчёт: H = 2413 мм; h = 2413 / 13 = 185,62 мм. Число проступей при верхнем полу в роли последней поверхности — 12. При ширине проступи 10″ (254 мм) горизонтальная длина B = 3048 мм, геометрическая длина L ≈ 3887 мм. Это арифметический метрический пример, а не рекомендуемая конфигурация.</p>
+  <div class="notice"><strong>Контроль.</strong> n × h должно равняться H. Проверьте, что количество горизонтальных шагов соответствует реальной схеме примыкания к верхнему этажу или площадке. Учитывайте толщины чистовых покрытий.</div>
+ </section>
+ <section id="stair-stringer">
+  <h3>3. Разметка косоура угольником SWENSON</h3>
+  <p>В руководстве Swanson описывается работа с угольником Big 12 и разметочной планкой Layout Bar. Планка позволяет задать повторяющиеся размеры подъёма (rise) и горизонтального шага (run). Угольник прижимают к базовой кромке доски и переносят линии подступенка и проступи, сохраняя неизменную настройку.</p>
+  <figure class="diagram"><img src="assets/stairs/stringer-layout.png" alt="Разметка косоура угольником и разметочной планкой" loading="lazy"><figcaption>Повторяющаяся разметка линий подступенка и проступи на заготовке косоура.</figcaption></figure>
+  <ol><li>Проверьте чертёж марша, число подступенков и проступей.</li><li>Задайте на разметочной планке размеры h и b по проверенным метрическим отметкам.</li><li>Прижмите угольник к ровной базовой кромке косоура.</li><li>Отметьте вертикальную линию подступенка и горизонтальную линию проступи.</li><li>Переставляйте угольник с неизменной настройкой, повторяя разметку.</li><li>Проверьте крайние линии, остаточное сечение древесины и опорные зоны до распила.</li></ol>
+  <p><b>Примечание:</b> оригинальная оснастка и шкалы Big 12 размечены в дюймах. Для метрической версии необходим отдельный контрольный шаблон и проверка соответствия фактических отметок инструмента. Не считывайте метрические размеры приблизительно с дюймовой шкалы.</p>
+ </section>
+ <section id="stair-ends">
+  <h3>4. Верхний и нижний узлы косоура</h3>
+  <figure class="diagram"><img src="assets/stairs/stringer-end-details.png" alt="Верхний и нижний узлы косоура с учётом толщины ступени и линий реза" loading="lazy"><figcaption>Верхний и нижний узлы необходимо привязать к реальным опорам и чистовым уровням.</figcaption></figure>
+  <h4>Нижний узел</h4><p>Если разметка начинается от полной геометрии марша, нижний подступенок корректируют с учётом толщины первой проступи. Иначе после монтажа ступени фактическая высота первого подъёма может отличаться от остальных. Нижний опорный рез должен соответствовать чистому уровню пола и принятому способу крепления.</p>
+  <h4>Верхний узел</h4><p>Верхний пол или площадка обычно образуют последнюю горизонтальную поверхность марша. Геометрия верхнего реза зависит от того, опирается ли косоур на площадку сверху или крепится к торцевой балке. Заранее проверьте длину опорного участка и положение крепежа.</p>
+  <div class="notice"><strong>Перед серийной разметкой</strong> изготовьте один полноразмерный шаблон, проверьте его на месте и только после этого переносите разметку на остальные косоуры.</div>
+ </section>
+ <section id="stair-turns">
+  <h3>5. Площадки и забежные ступени</h3>
+  <figure class="diagram"><img src="assets/stairs/landings-winders.png" alt="Сравнение лестничной площадки и забежных ступеней при повороте марша" loading="lazy"><figcaption>Поворот лестницы с площадкой и с забежными ступенями.</figcaption></figure>
+  <p>Площадка — горизонтальный участок между маршами; забежные ступени обеспечивают поворот без площадки. В плане следует проверить ширину каждой забежной ступени по линии движения, а также ширину в узкой части. Нельзя оценивать такую лестницу только по боковому виду или формуле прямого марша.</p>
+  <p>В оригинальном руководстве Swanson при повороте на 90° обсуждается применение площадки и альтернативного решения с забежными ступенями. Для забежных ступеней рекомендуется сначала выполнить полноразмерную плановую раскладку и проверить равномерность шага по линии движения. Конкретные минимальные размеры должны соответствовать местным нормам.</p>
+ </section>
+ <section id="stair-outdoor">
+  <h3>6. Наружные ступени</h3>
+  <p>Для наружных ступеней необходимо учитывать отвод воды, нескользкость поверхности, воздействие влаги и морозов, а также устойчивость основания. В оригинале упоминается небольшой уклон проступи наружу; значение 1/8″ соответствует 3,175 мм. Это перевод исходной величины, а не универсальное проектное требование: направление и величину уклона выбирают по конструкции и местным правилам.</p>
+ </section>
+ <section id="stair-calculator">
+  <h3>7. Интерактивный калькулятор прямой лестницы</h3>
+  <p>Введите высоту между чистыми полами, целое число подступенков и ширину проступи. Калькулятор показывает геометрию прямого марша; он не рассчитывает несущую способность, крепления, площадки и забежные ступени.</p>
+  <div class="calculator">
+   <div class="calc-grid"><div class="calc-field"><label for="stair-H">Общая высота H, мм</label><input id="stair-H" type="number" min="1" step="1" value="2800"></div><div class="calc-field"><label for="stair-n">Число подступенков n</label><input id="stair-n" type="number" min="2" step="1" value="16"></div><div class="calc-field"><label for="stair-b">Ширина проступи b, мм</label><input id="stair-b" type="number" min="1" step="1" value="280"></div></div>
+   <div class="calc-results" aria-live="polite"><div class="calc-result"><span>Высота подступенка h</span><strong id="stair-out-h">175 мм</strong></div><div class="calc-result"><span>Количество проступей</span><strong id="stair-out-nb">15</strong></div><div class="calc-result"><span>Горизонтальная длина B</span><strong id="stair-out-B">4200 мм</strong></div><div class="calc-result"><span>Геометрическая длина L</span><strong id="stair-out-L">5047,8 мм</strong></div><div class="calc-result"><span>Угол одной ступени</span><strong id="stair-out-a1">32,0°</strong></div><div class="calc-result"><span>Угол габарита марша</span><strong id="stair-out-a2">33,7°</strong></div><div class="calc-result"><span>2h + b</span><strong id="stair-out-rule">630 мм</strong></div><div class="calc-result"><span>h × b</span><strong id="stair-out-product">49 000 мм²</strong></div></div>
+   <p class="calc-note" id="stair-status" aria-live="polite">Геометрический расчёт. Эмпирические правила Swanson не являются строительными нормами.</p>
+  </div>
+  <div class="formula">h = H / n; &nbsp; N = n − 1; &nbsp; B = bN; &nbsp; L = √(H² + B²)</div>
+ </section>
+ <section id="stair-checklist">
+  <h3>8. Контроль перед изготовлением</h3>
+  <ol><li>Высота измерена между чистовыми уровнями полов.</li><li>Число подступенков целое, а сумма высот равна общей высоте.</li><li>Число проступей соответствует верхнему узлу и принятой схеме.</li><li>Учтены толщины настила, ступеней и чистовых покрытий.</li><li>Проверены опорные зоны, крепления и остаточное сечение косоура.</li><li>Проверены местные требования к ширине марша, ограждениям, поручням и просвету.</li><li>Выполнен полноразмерный контрольный шаблон до разметки всех деталей.</li></ol>
+  <p class="small">Источник тематической структуры: Swanson’s Little Blue Book, глава “Stairway Layout and Design”. Метрические значения являются пересчётом указанных в книге дюймовых размеров. Редакционные пояснения и формулы прямого марша даны отдельно и не должны приниматься за нормативные требования.</p>
+ </section>
 </section>
 </article>
 <aside class="side">
@@ -497,7 +554,7 @@ th{font-weight:750}
   </div>
   <div id="stairsNav" hidden>
    <h4>Лестничные конструкции</h4>
-   <a href="#stairsPanel">Общие сведения и содержание раздела</a>
+   <a href="#stair-terms">Элементы и термины</a><a href="#stair-calculation">Расчёт лестницы</a><a href="#stair-stringer">Разметка косоура</a><a href="#stair-ends">Верхний и нижний узлы</a><a href="#stair-turns">Площадки и забежные ступени</a><a href="#stair-outdoor">Наружные ступени</a><a href="#stair-calculator">Калькулятор</a><a href="#stair-checklist">Контроль перед изготовлением</a>
   </div>
  </div>
  <div class="side-card"><h3>Обозначения</h3><p><span class="tag">мм</span> миллиметр</p><p><span class="tag">м</span> метр</p><p><span class="tag">°</span> градус</p><p><span class="tag">α</span> угол наклона</p></div>
@@ -525,6 +582,24 @@ th{font-weight:750}
  }
  [roofTab,areaRoofTab].forEach(el=>el.addEventListener('click',()=>selectArea('roof')));
  [stairsTab,areaStairsTab].forEach(el=>el.addEventListener('click',()=>selectArea('stairs')));
+
+
+ const stairFields=['stair-H','stair-n','stair-b'].map(id=>document.getElementById(id));
+ const stairFmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:1});
+ const stairSet=(id,v,suffix='')=>document.getElementById(id).textContent=stairFmt.format(v)+suffix;
+ function calcStairs(){
+  const H=Number(stairFields[0].value),n=Number(stairFields[1].value),b=Number(stairFields[2].value);
+  const status=document.getElementById('stair-status');
+  if(!Number.isFinite(H)||!Number.isInteger(n)||!Number.isFinite(b)||H<=0||n<2||b<=0){
+   ['stair-out-h','stair-out-nb','stair-out-B','stair-out-L','stair-out-a1','stair-out-a2','stair-out-rule','stair-out-product'].forEach(id=>document.getElementById(id).textContent='—');
+   status.textContent='Введите положительную высоту, целое число подступенков не менее 2 и положительную ширину проступи.';return;
+  }
+  const stepH=H/n,count=n-1,B=b*count,L=Math.hypot(H,B),a1=Math.atan(stepH/b)*180/Math.PI,a2=Math.atan(H/B)*180/Math.PI;
+  stairSet('stair-out-h',stepH,' мм');stairSet('stair-out-nb',count);stairSet('stair-out-B',B,' мм');stairSet('stair-out-L',L,' мм');
+  stairSet('stair-out-a1',a1,'°');stairSet('stair-out-a2',a2,'°');stairSet('stair-out-rule',2*stepH+b,' мм');stairSet('stair-out-product',stepH*b,' мм²');
+  status.textContent='Расчёт геометрии выполнен. Проверьте схему верхнего примыкания и применимые строительные требования; соотношения Swanson являются справочными.';
+ }
+ stairFields.forEach(el=>el.addEventListener('input',calcStairs));calcStairs();
 
  const viewer=document.getElementById('viewerImage');
  document.querySelectorAll('figure.diagram img').forEach(function(img){
