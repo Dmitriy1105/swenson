@@ -30,18 +30,78 @@ figure.diagram{margin:22px 0 28px;padding:12px;border:1px solid var(--line);bord
 footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer a{color:white}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;grid-template-columns:1fr 1fr}.side-card:last-child{grid-column:1/-1}}
 @media(max-width:560px){header{padding:34px 0}.side,.grid{grid-template-columns:1fr}article{padding:20px}table{font-size:.86rem}th,td{padding:8px}}
+
+/* Улучшенное отображение технических иллюстраций */
+figure.diagram{padding:14px;box-shadow:0 2px 10px rgba(23,43,77,.06)}
+figure.diagram img{cursor:zoom-in;transition:transform .18s ease}
+figure.diagram img:hover{filter:contrast(1.02)}
+figure.diagram figcaption{max-width:78ch;margin:12px auto 2px}
+.table-wrap{width:100%;overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:10px}
+.table-wrap table{margin:0;min-width:620px}
+th{font-weight:750}
+.formula{border:1px solid #d8e3ee;color:#142747;font-family:Georgia,"Times New Roman",serif;letter-spacing:.01em;overflow-wrap:anywhere}
+.formula .explain{display:block;font:400 .82rem/1.5 system-ui,sans-serif;color:var(--muted);margin-top:5px}
+.header-actions{display:flex;justify-content:flex-end;margin-bottom:12px}
+.print-button,.calc-button,.dialog-close{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid rgba(255,255,255,.42);border-radius:9px;padding:10px 15px;background:rgba(255,255,255,.12);color:#fff;font:650 .95rem system-ui,sans-serif;cursor:pointer}
+.print-button:hover{background:rgba(255,255,255,.22)}
+.print-button svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.calculator{border:1px solid var(--line);border-radius:14px;background:#f8fbfe;padding:20px;margin:20px 0}
+.calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.calc-field label{display:block;font-weight:700;color:var(--navy);font-size:.92rem;margin-bottom:6px}
+.calc-field input{width:100%;min-width:0;border:1px solid #b9c9d8;border-radius:8px;padding:11px 12px;font:inherit;background:#fff;color:var(--ink)}
+.calc-field input:focus{outline:3px solid #b9d8f2;border-color:var(--blue)}
+.calc-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.calc-result{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px}
+.calc-result span{display:block;color:var(--muted);font-size:.85rem}
+.calc-result strong{display:block;color:var(--navy);font-size:1.25rem;font-variant-numeric:tabular-nums}
+.calc-note{color:var(--muted);font-size:.88rem;margin:12px 0 0}
+#imageViewer{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);max-height:96vh;overflow:visible}
+#imageViewer::backdrop{background:rgba(10,20,35,.88)}
+#imageViewer img{display:block;max-width:94vw;max-height:88vh;width:auto;height:auto;object-fit:contain;background:#fff;border-radius:8px}
+#imageViewer .dialog-close{position:absolute;right:0;bottom:calc(100% + 10px);background:#172b4d;border-color:#fff}
+@media(max-width:700px){.calc-grid{grid-template-columns:1fr}.calc-results{grid-template-columns:1fr 1fr}.header-actions{justify-content:flex-start}}
+@media print{
+ @page{size:A4;margin:15mm}
+ html{scroll-behavior:auto}
+ body{background:#fff;color:#000;font-size:10.5pt;line-height:1.45}
+ header{background:#fff!important;color:#000!important;padding:0 0 12mm;border-bottom:2px solid #172b4d}
+ header p{color:#222}
+ .eyebrow{color:#333}
+ nav,.side,.header-actions,.print-button,#imageViewer,.no-print{display:none!important}
+ main{padding:8mm 0 0!important}
+ .wrap{max-width:none;padding:0}
+ .layout{display:block}
+ article{border:0;padding:0;box-shadow:none}
+ section{break-inside:auto;margin-bottom:10mm}
+ h2,h3{break-after:avoid;color:#142747}
+ figure.diagram{break-inside:avoid;box-shadow:none;border:1px solid #bbb;padding:5mm}
+ figure.diagram img{max-height:175mm;width:auto;max-width:100%;margin:auto}
+ figure.diagram img:hover{filter:none}
+ .notice,.tile,.formula,.calc-result{break-inside:avoid}
+ .table-wrap{overflow:visible;border:0}
+ table,.table-wrap table{display:table;width:100%;min-width:0;font-size:8.5pt}
+ tr{break-inside:avoid}
+ th,td{padding:5px 6px}
+ .calculator{background:#fff}
+ .calc-field input{border:0;border-bottom:1px solid #888;padding:2px}
+ footer{background:#fff!important;color:#222;padding:8mm 0 0;border-top:1px solid #888}
+ footer .wrap{padding:0}
+ a{color:#000;text-decoration:none}
+}
+
 </style>
 </head>
 <body>
 <header>
  <div class="wrap">
+  <div class="header-actions"><button class="print-button" type="button" onclick="window.print()" aria-label="Распечатать руководство"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/><path d="M17 11h.01"/></svg>Распечатать</button></div>
   <div class="eyebrow">Практическое руководство · метрическая система</div>
   <h1>Угольник SWENSON</h1>
   <p>Как измерять углы, размечать пиломатериалы и выполнять расчёты для кровельных конструкций.</p>
  </div>
 </header>
 <nav><div class="wrap">
- <a href="#start">Начало работы</a><a href="#parts">Устройство</a><a href="#scales">Шкалы</a><a href="#one-number">Метод одного числа</a><a href="#common">COMMON</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">JACK RAFTERS</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#audit">Проверка</a><a href="#metric">Метрические расчёты</a><a href="#glossary">Термины</a><a href="#contents">Содержание</a>
+ <a href="#start">Начало работы</a><a href="#parts">Устройство</a><a href="#scales">Шкалы</a><a href="#one-number">Метод одного числа</a><a href="#common">COMMON</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">JACK RAFTERS</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#calculator">Калькулятор</a><a href="#audit">Проверка</a><a href="#metric">Метрические расчёты</a><a href="#glossary">Термины</a><a href="#contents">Содержание</a>
 </div></nav>
 <main class="wrap">
 <div class="layout">
@@ -83,9 +143,9 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <h3>Перевод уклона в градусы</h3>
  <div class="formula">α = arctan(подъём / горизонтальный пробег)</div>
  <p>Для отношения 5:12 угол составляет приблизительно 22,6°. Значение следует считать по отношению, а не подменять число уклона градусами.</p>
- <table><thead><tr><th>Отношение подъёма к пробегу</th><th>Угол, примерно</th></tr></thead><tbody>
+ <div class="table-wrap"><table><thead><tr><th>Отношение подъёма к пробегу</th><th>Угол, примерно</th></tr></thead><tbody>
  <tr><td>1:12</td><td>4,8°</td></tr><tr><td>2:12</td><td>9,5°</td></tr><tr><td>3:12</td><td>14,0°</td></tr><tr><td>4:12</td><td>18,4°</td></tr><tr><td>5:12</td><td>22,6°</td></tr><tr><td>6:12</td><td>26,6°</td></tr><tr><td>8:12</td><td>33,7°</td></tr><tr><td>12:12</td><td>45,0°</td></tr>
- </tbody></table>
+ </tbody></table></div>
  <p class="small">Значения округлены до 0,1°. Это справочные геометрические пересчёты отношения, а не таблица заводской калибровки угольника.</p>
 </section>
 
@@ -147,14 +207,14 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <h3>6. Разметьте опорный запил</h3>
  <p>Опорный запил (seat cut) формирует площадку опирания стропила на мауэрлат или верхнюю обвязку. Его положение и глубина зависят от ширины опоры, сечения стропила и проектного решения. Не назначайте глубину выреза только по этому учебному примеру: проверьте несущую способность сечения и требования местных строительных норм.</p>
  <h3>7. Контрольный пример: результат расчёта</h3>
- <table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody>
+ <div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody>
  <tr><td>Ширина здания между опорами</td><td>6 000 мм</td></tr>
  <tr><td>Горизонтальное проложение рядового стропила</td><td>3 000 мм</td></tr>
  <tr><td>Уклон</td><td>5:12</td></tr>
  <tr><td>Вертикальный подъём</td><td>1 250 мм</td></tr>
  <tr><td>Геометрическая длина до конька</td><td>3 250 мм</td></tr>
  <tr><td>Угол к горизонтали</td><td>22,6°</td></tr>
- </tbody></table>
+ </tbody></table></div>
  <div class="notice"><strong>Перед серийным раскроем:</strong> изготовьте один шаблон, проверьте посадку на месте и только после этого переносите разметку на остальные заготовки. Расчёт геометрической длины не заменяет проектирование узлов и проверку несущей способности.</div>
 </section>
 
@@ -178,12 +238,12 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <div class="formula">L HIP-VAL = √(Rдиаг² + H²)</div>
  <div class="formula">L HIP-VAL = √(424,3² + 125²) ≈ 442,3 мм</div>
  <p>Для сравнения, длина рядового стропила на том же базовом горизонтальном пробеге 300 мм составляет 325 мм. Диагональный элемент длиннее, потому что его горизонтальная проекция проходит по диагонали плана.</p>
- <table><thead><tr><th>Параметр</th><th>COMMON</th><th>HIP-VAL</th></tr></thead><tbody>
+ <div class="table-wrap"><table><thead><tr><th>Параметр</th><th>COMMON</th><th>HIP-VAL</th></tr></thead><tbody>
  <tr><td>Горизонтальное проложение в плане</td><td>300 мм</td><td>424,3 мм</td></tr>
  <tr><td>Вертикальный подъём</td><td>125 мм</td><td>125 мм</td></tr>
  <tr><td>Длина по наклонной</td><td>325 мм</td><td>442,3 мм</td></tr>
  <tr><td>Угол элемента к горизонтали</td><td>22,62°</td><td>16,42°</td></tr>
- </tbody></table>
+ </tbody></table></div>
  <h3>3. Не путайте уклон ската и угол накосного стропила</h3>
  <p>Уклон каждого ската в примере один и тот же — 5:12, а угол рядового стропила к горизонтали составляет около 22,62°. Но накосное стропило имеет другую горизонтальную проекцию, поэтому его пространственный угол к горизонтали меньше:</p>
  <div class="formula">α HIP = arctan(125 / 424,3) ≈ 16,42°</div>
@@ -225,12 +285,12 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <div class="formula">H = 600 × 5 / 12 = 250 мм</div>
  <p>Геометрическая длина нарожника по наклонной линии:</p>
  <div class="formula">L = √(600² + 250²) = 650 мм</div>
- <table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody>
+ <div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody>
  <tr><td>Уклон ската</td><td>5:12</td></tr>
  <tr><td>Горизонтальное проложение</td><td>600 мм</td></tr>
  <tr><td>Подъём</td><td>250 мм</td></tr>
  <tr><td>Геометрическая длина</td><td>650 мм</td></tr>
- </tbody></table>
+ </tbody></table></div>
  <p>Это учебный расчёт одного нарожника. Для реальной крыши горизонтальное проложение определяют по плану от опорной линии до линии примыкания к HIP или VALLEY. Учитывают шаг стропил, толщину диагонального элемента и способ соединения.</p>
  <h3>3. Разметка и торцевые срезы</h3>
  <p>По оригинальному руководству для обычных нарожников используют шкалу COMMON и то же значение подъёма, что и для рядовых стропил. На конце, который примыкает к HIP или VALLEY, размечают отвесную линию, затем выполняют сопрягающий боковой срез под 45°. У CRIPPLE JACK отвесные линии размечают на обоих концах, а боковые срезы выполняют под 45°. (Оригинал: печатная стр. 25.)</p>
@@ -276,7 +336,7 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <div class="notice"><strong>Единая метрическая конвенция:</strong> уклон задаётся как вертикальный подъём в миллиметрах на 1 000 мм горизонтального проложения (мм/м). Например, 417 мм/м практически соответствует исходному отношению 5:12. Это не градусы и не отметка дюймовой шкалы угольника.</div>
  <h3>1. Таблица уклонов и длин на 1 000 мм базового проложения</h3>
  <p>Для HIP-VAL горизонтальная проекция диагонального элемента в плане при квадратной геометрии равна √2 от базового проложения COMMON. Поэтому коэффициент HIP-VAL рассчитан как √(2 + q²), где q — подъём в метрах на 1 м базового проложения.</p>
- <table><thead><tr><th>Подъём, мм/м</th><th>Угол ската</th><th>COMMON, мм/м</th><th>HIP-VAL, мм/м</th><th>Разница длин соседних JACK при шаге 400 мм</th><th>Разница длин соседних JACK при шаге 600 мм</th></tr></thead><tbody><tr><td>50</td><td>2,86°</td><td>1 001</td><td>1 415</td><td>400</td><td>601</td></tr><tr><td>100</td><td>5,71°</td><td>1 005</td><td>1 418</td><td>402</td><td>603</td></tr><tr><td>150</td><td>8,53°</td><td>1 011</td><td>1 422</td><td>404</td><td>607</td></tr><tr><td>200</td><td>11,31°</td><td>1 020</td><td>1 428</td><td>408</td><td>612</td></tr><tr><td>250</td><td>14,04°</td><td>1 031</td><td>1 436</td><td>412</td><td>618</td></tr><tr><td>300</td><td>16,70°</td><td>1 044</td><td>1 446</td><td>418</td><td>626</td></tr><tr><td>350</td><td>19,29°</td><td>1 059</td><td>1 457</td><td>424</td><td>636</td></tr><tr><td>400</td><td>21,80°</td><td>1 077</td><td>1 470</td><td>431</td><td>646</td></tr><tr><td>450</td><td>24,23°</td><td>1 097</td><td>1 484</td><td>439</td><td>658</td></tr><tr><td>500</td><td>26,57°</td><td>1 118</td><td>1 500</td><td>447</td><td>671</td></tr><tr><td>550</td><td>28,81°</td><td>1 141</td><td>1 517</td><td>457</td><td>685</td></tr><tr><td>600</td><td>30,96°</td><td>1 166</td><td>1 536</td><td>466</td><td>700</td></tr></tbody></table>
+ <div class="table-wrap"><table><thead><tr><th>Подъём, мм/м</th><th>Угол ската</th><th>COMMON, мм/м</th><th>HIP-VAL, мм/м</th><th>Разница длин соседних JACK при шаге 400 мм</th><th>Разница длин соседних JACK при шаге 600 мм</th></tr></thead><tbody><tr><td>50</td><td>2,86°</td><td>1 001</td><td>1 415</td><td>400</td><td>601</td></tr><tr><td>100</td><td>5,71°</td><td>1 005</td><td>1 418</td><td>402</td><td>603</td></tr><tr><td>150</td><td>8,53°</td><td>1 011</td><td>1 422</td><td>404</td><td>607</td></tr><tr><td>200</td><td>11,31°</td><td>1 020</td><td>1 428</td><td>408</td><td>612</td></tr><tr><td>250</td><td>14,04°</td><td>1 031</td><td>1 436</td><td>412</td><td>618</td></tr><tr><td>300</td><td>16,70°</td><td>1 044</td><td>1 446</td><td>418</td><td>626</td></tr><tr><td>350</td><td>19,29°</td><td>1 059</td><td>1 457</td><td>424</td><td>636</td></tr><tr><td>400</td><td>21,80°</td><td>1 077</td><td>1 470</td><td>431</td><td>646</td></tr><tr><td>450</td><td>24,23°</td><td>1 097</td><td>1 484</td><td>439</td><td>658</td></tr><tr><td>500</td><td>26,57°</td><td>1 118</td><td>1 500</td><td>447</td><td>671</td></tr><tr><td>550</td><td>28,81°</td><td>1 141</td><td>1 517</td><td>457</td><td>685</td></tr><tr><td>600</td><td>30,96°</td><td>1 166</td><td>1 536</td><td>466</td><td>700</td></tr></tbody></table></div>
  <p class="small">Длины COMMON и HIP-VAL в таблице — длины наклонных элементов на каждый 1 000 мм базового горизонтального проложения. Укорочение JACK — расчётная разница длин соседних нарожников при указанном шаге, в стандартной геометрии с диагональю 45°.</p>
  <h3>2. COMMON — длина рядового стропила</h3>
  <div class="formula">L COMMON = R × √(1 + q²)</div>
@@ -291,13 +351,35 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <p>Нарожник имеет тот же уклон, что и рядовой стропильный элемент ската. Для каждого нарожника:</p>
  <div class="formula">L JACK = r × √(1 + q²)</div>
  <p>Здесь r — собственное горизонтальное проложение конкретного нарожника от опорной линии до расчётной точки примыкания к HIP или VALLEY. Для уклона 5:12 получаем следующую таблицу отдельных геометрических длин:</p>
-<table><thead><tr><th>Горизонтальное проложение JACK</th><th>Подъём при 5:12</th><th>Длина JACK</th></tr></thead><tbody><tr><td>600 мм</td><td>250 мм</td><td>650 мм</td></tr><tr><td>1 200 мм</td><td>500 мм</td><td>1 300 мм</td></tr><tr><td>1 800 мм</td><td>750 мм</td><td>1 950 мм</td></tr><tr><td>2 400 мм</td><td>1 000 мм</td><td>2 600 мм</td></tr></tbody></table>
+<div class="table-wrap"><table><thead><tr><th>Горизонтальное проложение JACK</th><th>Подъём при 5:12</th><th>Длина JACK</th></tr></thead><tbody><tr><td>600 мм</td><td>250 мм</td><td>650 мм</td></tr><tr><td>1 200 мм</td><td>500 мм</td><td>1 300 мм</td></tr><tr><td>1 800 мм</td><td>750 мм</td><td>1 950 мм</td></tr><tr><td>2 400 мм</td><td>1 000 мм</td><td>2 600 мм</td></tr></tbody></table></div>
 <p>В стандартной схеме с диагональю 45° разница длин соседних нарожников при шаге по карнизу s составляет:</p>
  <div class="formula">ΔL JACK = s × √(1 + q²)</div>
  <p>Пример для подъёма 417 мм/м и шага 600 мм: разница длин соседних нарожников составляет примерно 650 мм. Это геометрическая разница длин по наклонной линии; длины заготовок и точки длинных/коротких торцов зависят от типа соединения и толщины диагонального стропила.</p>
  <h3>5. Таблица углов для метрического уклона</h3>
  <p>Угол ската к горизонту рассчитывается независимо от типа стропила: α = arctan(подъём / горизонтальное проложение). В таблице приведены значения для выбранной конвенции мм/м. Для HIP-VAL пространственный угол к горизонту другой и определяется отдельной формулой: arctan(q/√2).</p>
- <table><thead><tr><th>Подъём, мм/м</th><th>Угол ската COMMON</th><th>Угол оси HIP-VAL к горизонту</th></tr></thead><tbody><tr><td>50</td><td>2,86°</td><td>2,02°</td></tr><tr><td>100</td><td>5,71°</td><td>4,04°</td></tr><tr><td>150</td><td>8,53°</td><td>6,05°</td></tr><tr><td>200</td><td>11,31°</td><td>8,05°</td></tr><tr><td>250</td><td>14,04°</td><td>10,02°</td></tr><tr><td>300</td><td>16,70°</td><td>11,98°</td></tr><tr><td>350</td><td>19,29°</td><td>13,90°</td></tr><tr><td>400</td><td>21,80°</td><td>15,79°</td></tr><tr><td>450</td><td>24,23°</td><td>17,65°</td></tr><tr><td>500</td><td>26,57°</td><td>19,47°</td></tr><tr><td>550</td><td>28,81°</td><td>21,25°</td></tr><tr><td>600</td><td>30,96°</td><td>22,99°</td></tr></tbody></table>
+ <div class="table-wrap"><table><thead><tr><th>Подъём, мм/м</th><th>Угол ската COMMON</th><th>Угол оси HIP-VAL к горизонту</th></tr></thead><tbody><tr><td>50</td><td>2,86°</td><td>2,02°</td></tr><tr><td>100</td><td>5,71°</td><td>4,04°</td></tr><tr><td>150</td><td>8,53°</td><td>6,05°</td></tr><tr><td>200</td><td>11,31°</td><td>8,05°</td></tr><tr><td>250</td><td>14,04°</td><td>10,02°</td></tr><tr><td>300</td><td>16,70°</td><td>11,98°</td></tr><tr><td>350</td><td>19,29°</td><td>13,90°</td></tr><tr><td>400</td><td>21,80°</td><td>15,79°</td></tr><tr><td>450</td><td>24,23°</td><td>17,65°</td></tr><tr><td>500</td><td>26,57°</td><td>19,47°</td></tr><tr><td>550</td><td>28,81°</td><td>21,25°</td></tr><tr><td>600</td><td>30,96°</td><td>22,99°</td></tr></tbody></table></div>
+</section>
+<section id="calculator">
+ <span class="tag">Инструмент · расчёт</span>
+ <h2>Интерактивный калькулятор стропил</h2>
+ <p>Введите горизонтальное проложение и подъём. Калькулятор рассчитает геометрическую длину COMMON и HIP-VAL, а также угол ската. Для JACK можно отдельно задать его горизонтальное проложение.</p>
+ <div class="calculator">
+  <div class="calc-grid">
+   <div class="calc-field"><label for="calc-run">Базовое горизонтальное проложение, мм</label><input id="calc-run" type="number" min="1" step="1" value="3000" inputmode="decimal"></div>
+   <div class="calc-field"><label for="calc-rise">Подъём на это проложение, мм</label><input id="calc-rise" type="number" min="0" step="1" value="1250" inputmode="decimal"></div>
+   <div class="calc-field"><label for="calc-jack">Проложение JACK, мм</label><input id="calc-jack" type="number" min="0" step="1" value="600" inputmode="decimal"></div>
+  </div>
+  <div class="calc-results" aria-live="polite" aria-atomic="true">
+   <div class="calc-result"><span>Угол ската COMMON</span><strong id="out-angle">22,62°</strong></div>
+   <div class="calc-result"><span>Угол оси HIP-VAL к горизонту</span><strong id="out-hip-angle">16,42°</strong></div>
+   <div class="calc-result"><span>Длина L COMMON</span><strong id="out-common">3 250 мм</strong></div>
+   <div class="calc-result"><span>Длина L HIP-VAL</span><strong id="out-hip">4 423 мм</strong></div>
+   <div class="calc-result"><span>Длина L JACK</span><strong id="out-jack">650 мм</strong></div>
+   <div class="calc-result"><span>Подъём на 1 000 мм пробега</span><strong id="out-slope">416,7 мм/м</strong></div>
+  </div>
+  <p class="calc-note" id="calc-status">Результаты — геометрические длины по расчётным линиям. Не учитывают толщину коньковой доски, свесы, запилы и конструктивные поправки.</p>
+ </div>
+ <div class="notice"><strong>Область применения:</strong> HIP-VAL рассчитывается для прямоугольного плана с диагональю 45° и одинаковым уклоном смежных скатов. Для сложной крыши требуется отдельная геометрическая модель.</div>
 </section>
 <section id="audit">
  <span class="tag">Раздел 08 · контроль качества</span>
@@ -333,7 +415,7 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
 </section>
 <section id="glossary">
  <h2>Основные термины</h2>
- <table><thead><tr><th>Обозначение</th><th>Русский термин</th><th>Назначение</th></tr></thead><tbody>
+ <div class="table-wrap"><table><thead><tr><th>Обозначение</th><th>Русский термин</th><th>Назначение</th></tr></thead><tbody>
  <tr><td>PIVOT</td><td>Точка поворота</td><td>Точка инструмента, относительно которой устанавливают угол; это не отдельная ось и не измерительная шкала.</td></tr>
  <tr><td>COMMON</td><td>Рядовые стропила</td><td>Стропила, идущие от карниза к коньку в основном скате.</td></tr>
  <tr><td>HIP</td><td>Накосное (диагональное) стропило</td><td>Элемент наружного наклонного ребра крыши.</td></tr>
@@ -344,7 +426,7 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
  <tr><td>BIRDSMOUTH</td><td>Опорный вырез («птичий клюв»)</td><td>Весь вырез в нижней части стропила, включающий опорную площадку и отвесную часть.</td></tr>
  <tr><td>HEEL PLUMB LINE</td><td>Линия пятки стропила</td><td>Отвесная линия у наружной грани опоры.</td></tr>
  <tr><td>TAIL / EAVE</td><td>Карнизный хвост / свес</td><td>Выступающая за опору часть стропила.</td></tr>
- </tbody></table>
+ </tbody></table></div>
 </section>
 <section id="contents">
  <h2>Содержание руководства</h2>
@@ -364,12 +446,53 @@ footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer
 </article>
 <aside class="side">
  <div class="side-card"><h3>Навигация</h3>
-  <a href="#start">Начало работы</a><a href="#parts">Устройство угольника</a><a href="#scales">Шкалы и уклоны</a><a href="#one-number">Метод одного числа</a><a href="#common">Рядовые стропила</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">Нарожники</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#audit">Проверка</a><a href="#metric">Метрические единицы</a><a href="#glossary">Словарь терминов</a><a href="#contents">План руководства</a>
+  <a href="#start">Начало работы</a><a href="#parts">Устройство угольника</a><a href="#scales">Шкалы и уклоны</a><a href="#one-number">Метод одного числа</a><a href="#common">Рядовые стропила</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">Нарожники</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#calculator">Калькулятор</a><a href="#audit">Проверка</a><a href="#metric">Метрические единицы</a><a href="#glossary">Словарь терминов</a><a href="#contents">План руководства</a>
  </div>
  <div class="side-card"><h3>Обозначения</h3><p><span class="tag">мм</span> миллиметр</p><p><span class="tag">м</span> метр</p><p><span class="tag">°</span> градус</p><p><span class="tag">α</span> угол наклона</p></div>
  <div class="side-card"><h3>О материале</h3><p class="small">Данное руководство не является официальным изданием Swanson Tool Co., но подготовлено на основе технических принципов Swanson’s Little Blue Book.</p></div>
 </aside>
 </div>
 </main>
+<dialog id="imageViewer" aria-label="Увеличенное техническое изображение"><button class="dialog-close" type="button" id="closeImageViewer">Закрыть ✕</button><img id="viewerImage" alt=""></dialog>
+<script>
+(function(){
+ const dialog=document.getElementById('imageViewer');
+ const viewer=document.getElementById('viewerImage');
+ document.querySelectorAll('figure.diagram img').forEach(function(img){
+  img.tabIndex=0;
+  img.setAttribute('role','button');
+  img.setAttribute('aria-label','Увеличить изображение: '+(img.alt||'техническая схема'));
+  function open(){viewer.src=img.currentSrc||img.src;viewer.alt=img.alt; if(typeof dialog.showModal==='function')dialog.showModal();else window.open(img.src,'_blank','noopener');}
+  img.addEventListener('click',open);
+  img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+ });
+ document.getElementById('closeImageViewer').addEventListener('click',function(){dialog.close();});
+ dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close();});
+ const fields=['calc-run','calc-rise','calc-jack'].map(id=>document.getElementById(id));
+ const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:1});
+ const set=(id,value,suffix)=>document.getElementById(id).textContent=fmt.format(value)+suffix;
+ function calculate(){
+  const run=Number(fields[0].value),rise=Number(fields[1].value),jack=Number(fields[2].value);
+  const status=document.getElementById('calc-status');
+  if(!Number.isFinite(run)||!Number.isFinite(rise)||!Number.isFinite(jack)||run<=0||rise<0||jack<0){
+   status.textContent='Проверьте ввод: проложение должно быть больше нуля, подъём и проложение JACK — неотрицательными.';
+   ['out-angle','out-hip-angle','out-common','out-hip','out-jack','out-slope'].forEach(id=>document.getElementById(id).textContent='—');
+   return;
+  }
+  const q=rise/run;
+  const common=run*Math.sqrt(1+q*q);
+  const hip=run*Math.sqrt(2+q*q);
+  const jackLength=jack*Math.sqrt(1+q*q);
+  const angle=Math.atan(q)*180/Math.PI;
+  const hipAngle=Math.atan(q/Math.sqrt(2))*180/Math.PI;
+  set('out-angle',angle,'°');set('out-hip-angle',hipAngle,'°');
+  set('out-common',common,' мм');set('out-hip',hip,' мм');set('out-jack',jackLength,' мм');
+  set('out-slope',q*1000,' мм/м');
+  status.textContent='Расчёт выполнен. Длины измеряются по геометрическим линиям без конструктивных поправок.';
+ }
+ fields.forEach(el=>el.addEventListener('input',calculate));
+ calculate();
+})();
+</script>
 <footer><div class="wrap">Учебное руководство по применению разметочного угольника. Все размеры в метрической системе. Перед практическим раскроем проверяйте разметку и расчёты на конкретной конструкции.</div></footer>
 </body></html>
