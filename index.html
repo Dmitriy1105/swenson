@@ -114,6 +114,10 @@ th{font-weight:750}
 </header>
 
 <main class="wrap">
+<div class="area-switch" role="tablist" aria-label="Основные разделы руководства">
+ <button type="button" class="area-tab active" id="areaRoofTab" role="tab" aria-selected="true" aria-controls="roofPanel">Кровля</button>
+ <button type="button" class="area-tab" id="areaStairsTab" role="tab" aria-selected="false" aria-controls="stairsPanel">Лестницы</button>
+</div>
 <div class="layout">
 <article>
 <div id="roofPanel" class="area-panel" role="tabpanel" aria-labelledby="roofTab">
@@ -506,20 +510,21 @@ th{font-weight:750}
 (function(){
  const dialog=document.getElementById('imageViewer');
  const roofTab=document.getElementById('roofTab'),stairsTab=document.getElementById('stairsTab');
+ const areaRoofTab=document.getElementById('areaRoofTab'),areaStairsTab=document.getElementById('areaStairsTab');
  const roofPanel=document.getElementById('roofPanel'),stairsPanel=document.getElementById('stairsPanel');
  function selectArea(area){
   const roof=area==='roof';
   roofPanel.hidden=!roof;stairsPanel.hidden=roof;
-  roofTab.classList.toggle('active',roof);stairsTab.classList.toggle('active',!roof);
- 
   document.getElementById('roofNav').hidden=!roof;
   document.getElementById('stairsNav').hidden=roof;
-  roofTab.classList.toggle('active',roof);stairsTab.classList.toggle('active',!roof);
+  [roofTab,areaRoofTab].forEach(el=>el.classList.toggle('active',roof));
+  [stairsTab,areaStairsTab].forEach(el=>el.classList.toggle('active',!roof));
   roofTab.setAttribute('aria-pressed',String(roof));stairsTab.setAttribute('aria-pressed',String(!roof));
+  areaRoofTab.setAttribute('aria-selected',String(roof));areaStairsTab.setAttribute('aria-selected',String(!roof));
   window.scrollTo({top:0,behavior:'smooth'});
  }
- roofTab.addEventListener('click',()=>selectArea('roof'));
- stairsTab.addEventListener('click',()=>selectArea('stairs'));
+ [roofTab,areaRoofTab].forEach(el=>el.addEventListener('click',()=>selectArea('roof')));
+ [stairsTab,areaStairsTab].forEach(el=>el.addEventListener('click',()=>selectArea('stairs')));
 
  const viewer=document.getElementById('viewerImage');
  document.querySelectorAll('figure.diagram img').forEach(function(img){
