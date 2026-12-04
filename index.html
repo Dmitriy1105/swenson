@@ -89,6 +89,13 @@ th{font-weight:750}
  a{color:#000;text-decoration:none}
 }
 
+
+.area-switch{display:flex;gap:8px;margin:0 0 24px;padding:6px;background:#edf2f7;border:1px solid var(--line);border-radius:12px}
+.area-tab{flex:1;border:0;border-radius:8px;padding:12px 18px;background:transparent;color:var(--navy);font:inherit;font-weight:750;cursor:pointer}
+.area-tab.active{background:var(--navy);color:white;box-shadow:0 2px 7px #172b4d25}
+.area-panel[hidden]{display:none}
+@media(max-width:600px){.area-switch{position:sticky;top:52px;z-index:4}.area-tab{padding:10px 8px}}
+@media print{.area-switch{display:none}#roofPanel[hidden],#stairsPanel[hidden]{display:none!important}}
 </style>
 </head>
 <body>
@@ -106,6 +113,11 @@ th{font-weight:750}
 <main class="wrap">
 <div class="layout">
 <article>
+<div class="area-switch" role="tablist" aria-label="Область применения угольника">
+ <button type="button" class="area-tab active" id="roofTab" role="tab" aria-selected="true" aria-controls="roofPanel">Кровля</button>
+ <button type="button" class="area-tab" id="stairsTab" role="tab" aria-selected="false" aria-controls="stairsPanel">Лестницы</button>
+</div>
+<div id="roofPanel" class="area-panel" role="tabpanel" aria-labelledby="roofTab">
 <section id="start">
  <span class="tag">Раздел 01 · основы</span>
  <h2>Начало работы с угольником</h2>
@@ -443,6 +455,34 @@ th{font-weight:750}
  </ol>
  <p class="small">Добавлены практические разделы по методу одного числа, COMMON, HIP-VAL, JACK RAFTERS и основным типам запилов. Добавлены метрические таблицы и предварительный аудит расчётов. Перед окончательной публикацией остаётся практическая проверка на шаблоне.</p>
 </section>
+</div>
+<section id="stairsPanel" class="area-panel" role="tabpanel" aria-labelledby="stairsTab" hidden>
+ <span class="tag">Отдельное направление · лестницы</span>
+ <h2>Лестницы — расчёт и разметка косоуров</h2>
+ <p>Этот раздел посвящён применению угольника SWENSON при разметке деревянных лестниц. Он подготовлен по соответствующей части Swanson’s Little Blue Book — <i>Stairway Layout and Design</i>.</p>
+ <div class="notice"><strong>Важно.</strong> Раздел о лестницах отделён от кровельного раздела. Здесь будут рассмотрены геометрия лестницы, расчёт ступеней и перенос размеров на косоур. Все числовые примеры и таблицы должны быть заново проверены и представлены в метрической системе.</div>
+ <h3>Содержание раздела</h3>
+ <div class="grid">
+  <div class="tile"><b>1. Устройство лестницы</b>Общая высота, горизонтальная длина, подступенок, проступь, косоур и площадка.</div>
+  <div class="tile"><b>2. Расчёт ступеней</b>Определение числа подступенков, высоты каждого подступенка и ширины проступи.</div>
+  <div class="tile"><b>3. Разметка косоура</b>Настройка угольника, повторение разметки ступеней и контроль линий реза.</div>
+  <div class="tile"><b>4. Верхний и нижний узлы</b>Учёт толщины чистового пола, ступеней и опорных элементов.</div>
+  <div class="tile"><b>5. Площадки и повороты</b>Прямые лестницы, промежуточные площадки и забежные ступени.</div>
+  <div class="tile"><b>6. Метрические примеры</b>Пересчитанные задачи, таблицы и контрольные расчёты в миллиметрах и метрах.</div>
+ </div>
+ <h3>Термины</h3>
+ <table><thead><tr><th>Английский термин</th><th>Русское обозначение</th></tr></thead><tbody>
+ <tr><td>Stairway / Stair</td><td>Лестница</td></tr>
+ <tr><td>Riser</td><td>Подступенок</td></tr>
+ <tr><td>Tread</td><td>Проступь (горизонтальная поверхность ступени)</td></tr>
+ <tr><td>Stringer</td><td>Косоур</td></tr>
+ <tr><td>Landing</td><td>Лестничная площадка</td></tr>
+ <tr><td>Winder</td><td>Забежная ступень</td></tr>
+ <tr><td>Total Rise</td><td>Общая высота подъёма</td></tr>
+ <tr><td>Total Run</td><td>Общая горизонтальная длина лестницы</td></tr>
+ </tbody></table>
+ <p class="small">Числовые рекомендации оригинального руководства не следует автоматически считать действующими строительными нормами. При подготовке практических примеров необходимо отдельно учитывать местные требования к безопасности лестниц.</p>
+</section>
 </article>
 <aside class="side">
  <div class="side-card"><h3>Навигация</h3>
@@ -457,6 +497,20 @@ th{font-weight:750}
 <script>
 (function(){
  const dialog=document.getElementById('imageViewer');
+ const roofTab=document.getElementById('roofTab'),stairsTab=document.getElementById('stairsTab');
+ const roofPanel=document.getElementById('roofPanel'),stairsPanel=document.getElementById('stairsPanel');
+ function selectArea(area){
+  const roof=area==='roof';
+  roofPanel.hidden=!roof;stairsPanel.hidden=roof;
+  roofTab.classList.toggle('active',roof);stairsTab.classList.toggle('active',!roof);
+  roofTab.setAttribute('aria-selected',String(roof));stairsTab.setAttribute('aria-selected',String(!roof));
+  document.querySelector('aside.side').hidden=!roof;
+  document.querySelector('nav').hidden=!roof;
+  window.scrollTo({top:0,behavior:'smooth'});
+ }
+ roofTab.addEventListener('click',()=>selectArea('roof'));
+ stairsTab.addEventListener('click',()=>selectArea('stairs'));
+
  const viewer=document.getElementById('viewerImage');
  document.querySelectorAll('figure.diagram img').forEach(function(img){
   img.tabIndex=0;
