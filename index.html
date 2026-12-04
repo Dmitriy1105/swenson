@@ -96,6 +96,11 @@ th{font-weight:750}
 .area-panel[hidden]{display:none}
 @media(max-width:600px){.area-switch{position:sticky;top:52px;z-index:4}.area-tab{padding:10px 8px}}
 @media print{.area-switch{display:none}#roofPanel[hidden],#stairsPanel[hidden]{display:none!important}}
+
+.side-area-button{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:7px 0;background:#f3f6fa;color:var(--navy);font:inherit;font-weight:750;cursor:pointer}
+.side-area-button.active{background:var(--navy);color:white}
+.side-card h4{font-size:.9rem;color:var(--muted);margin:18px 0 7px}
+#stairsNav[hidden],#roofNav[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -107,16 +112,10 @@ th{font-weight:750}
   <p>Как измерять углы, размечать пиломатериалы и выполнять расчёты для кровельных конструкций.</p>
  </div>
 </header>
-<nav><div class="wrap">
- <a href="#start">Начало работы</a><a href="#parts">Устройство</a><a href="#scales">Шкалы</a><a href="#one-number">Метод одного числа</a><a href="#common">COMMON</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">JACK RAFTERS</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#calculator">Калькулятор</a><a href="#audit">Проверка</a><a href="#metric">Метрические расчёты</a><a href="#glossary">Термины</a><a href="#contents">Содержание</a>
-</div></nav>
+
 <main class="wrap">
 <div class="layout">
 <article>
-<div class="area-switch" role="tablist" aria-label="Область применения угольника">
- <button type="button" class="area-tab active" id="roofTab" role="tab" aria-selected="true" aria-controls="roofPanel">Кровля</button>
- <button type="button" class="area-tab" id="stairsTab" role="tab" aria-selected="false" aria-controls="stairsPanel">Лестницы</button>
-</div>
 <div id="roofPanel" class="area-panel" role="tabpanel" aria-labelledby="roofTab">
 <section id="start">
  <span class="tag">Раздел 01 · основы</span>
@@ -485,8 +484,17 @@ th{font-weight:750}
 </section>
 </article>
 <aside class="side">
- <div class="side-card"><h3>Навигация</h3>
-  <a href="#start">Начало работы</a><a href="#parts">Устройство угольника</a><a href="#scales">Шкалы и уклоны</a><a href="#one-number">Метод одного числа</a><a href="#common">Рядовые стропила</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">Нарожники</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#calculator">Калькулятор</a><a href="#audit">Проверка</a><a href="#metric">Метрические единицы</a><a href="#glossary">Словарь терминов</a><a href="#contents">План руководства</a>
+ <div class="side-card"><h3>Разделы руководства</h3>
+  <button type="button" class="side-area-button active" id="roofTab" aria-pressed="true">Кровля</button>
+  <button type="button" class="side-area-button" id="stairsTab" aria-pressed="false">Лестницы</button>
+  <div id="roofNav">
+   <h4>Кровельные конструкции</h4>
+   <a href="#start">Начало работы</a><a href="#parts">Устройство угольника</a><a href="#scales">Шкалы и уклоны</a><a href="#one-number">Метод одного числа</a><a href="#common">Рядовые стропила</a><a href="#hipval">Накосные и ендовные стропила</a><a href="#jack">Нарожники</a><a href="#cuts">Запилы</a><a href="#tables">Метрические таблицы</a><a href="#calculator">Калькулятор</a><a href="#audit">Проверка</a><a href="#metric">Метрические единицы</a><a href="#glossary">Словарь терминов</a><a href="#contents">План руководства</a>
+  </div>
+  <div id="stairsNav" hidden>
+   <h4>Лестницы</h4>
+   <a href="#stairsPanel">Общие сведения</a><a href="#stair-terms">Термины и устройство</a><a href="#stair-layout">Расчёт ступеней и разметка косоура</a><a href="#stair-turns">Площадки и поворотные ступени</a><a href="#stair-calculator">Калькулятор лестницы</a>
+  </div>
  </div>
  <div class="side-card"><h3>Обозначения</h3><p><span class="tag">мм</span> миллиметр</p><p><span class="tag">м</span> метр</p><p><span class="tag">°</span> градус</p><p><span class="tag">α</span> угол наклона</p></div>
  <div class="side-card"><h3>О материале</h3><p class="small">Данное руководство не является официальным изданием Swanson Tool Co., но подготовлено на основе технических принципов Swanson’s Little Blue Book.</p></div>
@@ -503,9 +511,11 @@ th{font-weight:750}
   const roof=area==='roof';
   roofPanel.hidden=!roof;stairsPanel.hidden=roof;
   roofTab.classList.toggle('active',roof);stairsTab.classList.toggle('active',!roof);
-  roofTab.setAttribute('aria-selected',String(roof));stairsTab.setAttribute('aria-selected',String(!roof));
-  document.querySelector('aside.side').hidden=!roof;
-  document.querySelector('nav').hidden=!roof;
+ 
+  document.getElementById('roofNav').hidden=!roof;
+  document.getElementById('stairsNav').hidden=roof;
+  roofTab.classList.toggle('active',roof);stairsTab.classList.toggle('active',!roof);
+  roofTab.setAttribute('aria-pressed',String(roof));stairsTab.setAttribute('aria-pressed',String(!roof));
   window.scrollTo({top:0,behavior:'smooth'});
  }
  roofTab.addEventListener('click',()=>selectArea('roof'));
