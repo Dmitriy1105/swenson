@@ -583,7 +583,7 @@ th{font-weight:750}
   <p>Введите высоту между чистыми полами, целое число подступенков и ширину проступи. Калькулятор показывает геометрию прямого марша; он не рассчитывает несущую способность, крепления, площадки и забежные ступени.</p>
   <div class="calculator">
    <div class="calc-grid"><div class="calc-field"><label for="stair-H">Общая высота H, мм</label><input id="stair-H" type="number" min="1" step="1" value="2800"></div><div class="calc-field"><label for="stair-n">Число подступенков n</label><input id="stair-n" type="number" min="2" step="1" value="16"></div><div class="calc-field"><label for="stair-b">Ширина проступи b, мм</label><input id="stair-b" type="number" min="1" step="1" value="280"></div></div>
-   <div class="calc-results" aria-live="polite"><div class="calc-result"><span>Высота подступенка h</span><strong id="stair-out-h">175 мм</strong></div><div class="calc-result"><span>Количество проступей</span><strong id="stair-out-nb">15</strong></div><div class="calc-result"><span>Горизонтальная длина B</span><strong id="stair-out-B">4200 мм</strong></div><div class="calc-result"><span>Геометрическая длина L</span><strong id="stair-out-L">5047,8 мм</strong></div><div class="calc-result"><span>Угол одной ступени</span><strong id="stair-out-a1">32,0°</strong></div><div class="calc-result"><span>Угол габарита марша</span><strong id="stair-out-a2">33,7°</strong></div><div class="calc-result"><span>2h + b</span><strong id="stair-out-rule">630 мм</strong></div><div class="calc-result"><span>h × b</span><strong id="stair-out-product">49 000 мм²</strong></div></div>
+   <div class="calc-results" aria-live="polite"><div class="calc-result"><span>Высота подступенка h</span><strong id="stair-out-h">175 мм</strong></div><div class="calc-result"><span>Количество проступей</span><strong id="stair-out-nb">15</strong></div><div class="calc-result"><span>Горизонтальная длина B</span><strong id="stair-out-B">4200 мм</strong></div><div class="calc-result"><span>Геометрическая длина L</span><strong id="stair-out-L">5047,8 мм</strong></div><div class="calc-result"><span>Угол одной ступени</span><strong id="stair-out-a1">32,0°</strong></div><div class="calc-result"><span>Угол габарита марша</span><strong id="stair-out-a2">33,7°</strong></div><div class="calc-result"><span>h + b</span><strong id="stair-out-sum">455 мм</strong></div><div class="calc-result"><span>2h + b</span><strong id="stair-out-rule">630 мм</strong></div><div class="calc-result"><span>h × b</span><strong id="stair-out-product">49 000 мм²</strong></div></div>
    <div class="stair-rule-explain">
    <h4>Что означают три правила Swanson?</h4>
    <p>Это не три отдельных размера ступени и не площадь. Это три эмпирические проверки соотношения двух размеров: <b>h</b> — вертикальный подъём одной ступени, <b>b</b> — горизонтальная глубина шага (проступь).</p>
@@ -650,12 +650,12 @@ th{font-weight:750}
   const H=Number(stairFields[0].value),n=Number(stairFields[1].value),b=Number(stairFields[2].value);
   const status=document.getElementById('stair-status');
   if(!Number.isFinite(H)||!Number.isInteger(n)||!Number.isFinite(b)||H<=0||n<2||b<=0){
-   ['stair-out-h','stair-out-nb','stair-out-B','stair-out-L','stair-out-a1','stair-out-a2','stair-out-rule','stair-out-product'].forEach(id=>document.getElementById(id).textContent='—');
+   ['stair-out-h','stair-out-nb','stair-out-B','stair-out-L','stair-out-a1','stair-out-a2','stair-out-sum','stair-out-rule','stair-out-product'].forEach(id=>document.getElementById(id).textContent='—');
    status.textContent='Введите положительную высоту, целое число подступенков не менее 2 и положительную ширину проступи.';return;
   }
   const stepH=H/n,count=n-1,B=b*count,L=Math.hypot(H,B),a1=Math.atan(stepH/b)*180/Math.PI,a2=Math.atan(H/B)*180/Math.PI;
   stairSet('stair-out-h',stepH,' мм');stairSet('stair-out-nb',count);stairSet('stair-out-B',B,' мм');stairSet('stair-out-L',L,' мм');
-  stairSet('stair-out-a1',a1,'°');stairSet('stair-out-a2',a2,'°');stairSet('stair-out-rule',2*stepH+b,' мм');stairSet('stair-out-product',stepH*b,' мм²');
+  stairSet('stair-out-a1',a1,'°');stairSet('stair-out-a2',a2,'°');stairSet('stair-out-sum',stepH+b,' мм');stairSet('stair-out-rule',2*stepH+b,' мм');stairSet('stair-out-product',stepH*b,' мм²');
   status.textContent='Расчёт геометрии выполнен. Проверьте схему верхнего примыкания и применимые строительные требования; соотношения Swanson являются справочными.';
  }
  stairFields.forEach(el=>el.addEventListener('input',calcStairs));calcStairs();
