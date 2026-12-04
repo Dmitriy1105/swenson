@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b4d">
+<meta name="description" content="Практическое руководство по использованию разметочного угольника Speed Square. Русский язык, метрические единицы.">
+<title>Угольник Speed Square — руководство на русском</title>
+<style>
+:root{--navy:#172b4d;--blue:#2474b8;--pale:#eef5fb;--ink:#202a35;--muted:#5d6b79;--line:#dce4ec;--paper:#fff;--bg:#f5f7fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{background:linear-gradient(135deg,#142747,#245d91);color:white;padding:48px 20px 42px}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;opacity:.8}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.5rem 0 1rem}header p{max-width:720px;color:#e3edf7;font-size:1.1rem;margin:0}
+nav{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:8px;overflow:auto;padding-top:10px;padding-bottom:10px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--navy);font-weight:650;padding:8px 12px;border-radius:8px;font-size:.92rem}
+nav a:hover{background:var(--pale)}
+main{padding:28px 0 64px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:start}
+article,.side-card,.notice{background:var(--paper);border:1px solid var(--line);border-radius:14px}
+article{padding:clamp(20px,4vw,38px)}section{scroll-margin-top:80px;margin-bottom:42px}h2{color:var(--navy);font-size:1.65rem;line-height:1.25;margin:0 0 16px}h3{font-size:1.12rem;color:var(--navy);margin:24px 0 8px}
+p{margin:10px 0}ul,ol{padding-left:1.35rem}li{margin:.4rem 0}
+.side{position:sticky;top:72px;display:grid;gap:14px}.side-card{padding:18px}.side-card h3{margin:0 0 10px}.side-card a{display:block;color:#1c5c95;text-decoration:none;padding:5px 0}.side-card a:hover{text-decoration:underline}
+.notice{padding:16px 18px;background:#f7fbff;border-left:4px solid var(--blue);margin:18px 0}.notice strong{color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}.tile{border:1px solid var(--line);border-radius:10px;padding:15px;background:#fff}.tile b{display:block;color:var(--navy);margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--pale);color:var(--navy)}
+.formula{background:#f1f5f9;border-radius:10px;padding:15px;text-align:center;font-weight:700;font-size:1.1rem;margin:14px 0}
+.small{font-size:.9rem;color:var(--muted)}.tag{display:inline-block;background:#e8f2fb;color:#1c5c95;border-radius:30px;padding:3px 9px;font-size:.78rem;font-weight:700}
+footer{background:#142747;color:#dbe6f1;padding:26px 20px;font-size:.9rem}footer a{color:white}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;grid-template-columns:1fr 1fr}.side-card:last-child{grid-column:1/-1}}
+@media(max-width:560px){header{padding:34px 0}.side,.grid{grid-template-columns:1fr}article{padding:20px}table{font-size:.86rem}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="eyebrow">Практическое руководство · метрическая система</div>
+  <h1>Угольник Speed Square</h1>
+  <p>Как измерять углы, размечать пиломатериалы и выполнять расчёты для кровельных конструкций. Объяснения на русском языке, размеры в миллиметрах и метрах.</p>
+ </div>
+</header>
+<nav><div class="wrap">
+ <a href="#start">Начало работы</a><a href="#parts">Устройство</a><a href="#scales">Шкалы</a><a href="#metric">Метрические расчёты</a><a href="#glossary">Термины</a><a href="#contents">Содержание</a>
+</div></nav>
+<main class="wrap">
+<div class="layout">
+<article>
+<section id="start">
+ <span class="tag">Раздел 01 · основы</span>
+ <h2>Начало работы с угольником</h2>
+ <p>Разметочный угольник Speed Square — комбинированный инструмент для разметки и проверки прямых углов, переноса углов на заготовку и выполнения разметки элементов деревянных конструкций. В кровельных работах его используют, в частности, для разметки стропил.</p>
+ <div class="notice"><strong>Важно о модели инструмента.</strong> Форма корпуса, расположение шкал и подписи могут различаться у разных моделей и производителей. Перед работой сверьте названия и расположение обозначений с угольником, который у вас в руках.</div>
+ <h3>Что можно делать угольником</h3>
+ <div class="grid">
+  <div class="tile"><b>Проверять прямой угол</b>Контролировать взаимное положение кромок и торцов заготовки.</div>
+  <div class="tile"><b>Переносить угол</b>Устанавливать инструмент по заданному углу и проводить линию разметки.</div>
+  <div class="tile"><b>Размечать стропила</b>Строить линии отвесных и опорных запилов по расчётному уклону.</div>
+  <div class="tile"><b>Выполнять линейную разметку</b>Использовать корпус и его кромки как направляющую — если конструкция конкретной модели это допускает.</div>
+ </div>
+</section>
+<section id="parts">
+ <h2>Устройство угольника</h2>
+ <p>У классического треугольного угольника есть несколько рабочих элементов. Их названия помогают понять инструкции и обозначения на инструменте.</p>
+ <div class="grid">
+  <div class="tile"><b>Опорная кромка (заплечик)</b>Короткая выступающая часть корпуса. При разметке её прижимают к базовой кромке доски.</div>
+  <div class="tile"><b>Рабочая кромка</b>Длинная сторона, вдоль которой проводят линию карандашом или разметочным инструментом.</div>
+  <div class="tile"><b>Градусная шкала</b>Шкала для установки и переноса угла в градусах.</div>
+  <div class="tile"><b>Точка PIVOT</b>Опорная отметка, используемая при повороте угольника для установки заданного угла. Её положение зависит от конструкции модели.</div>
+  <div class="tile"><b>Шкала COMMON</b>Шкала, применяемая при разметке рядовых стропил.</div>
+  <div class="tile"><b>Шкала HIP-VAL</b>Шкала, применяемая при расчётах и разметке накосных стропил и ендовных элементов.</div>
+ </div>
+ <div class="notice"><strong>Не путайте шкалы.</strong> Градусная шкала показывает угол. COMMON и HIP-VAL относятся к разметке стропильных элементов и используют числовые значения уклона. Это разные способы задания и применения величин.</div>
+</section>
+<section id="scales">
+ <h2>Как понимать шкалы</h2>
+ <h3>Градусы</h3>
+ <p>Градусная шкала задаёт геометрический угол между линиями. Полный прямой угол равен 90°. Угол наклона ската можно выразить в градусах, если известны вертикальный подъём и горизонтальная проекция.</p>
+ <h3>Уклон как отношение подъёма к горизонтальному пробегу</h3>
+ <p>В кровельных расчётах уклон часто задают не градусами, а отношением вертикального подъёма к горизонтальному расстоянию. В оригинальном руководстве Swanson для метода «одного числа» используется подъём на 12 условных частей горизонтального пробега. Число уклона — это отношение, а не самостоятельная длина и не угол в градусах.</p>
+ <div class="formula">Уклон = вертикальный подъём ÷ горизонтальный пробег</div>
+ <p>Например, отношение 5:12 означает подъём 5 частей на каждые 12 таких же частей горизонтального пробега. В метрическом примере это можно записать как 125 мм подъёма на 300 мм пробега. Соотношение сохраняется, поскольку обе величины выражены в одинаковых единицах.</p>
+ <h3>Перевод уклона в градусы</h3>
+ <div class="formula">α = arctan(подъём / горизонтальный пробег)</div>
+ <p>Для отношения 5:12 угол составляет приблизительно 22,6°. Значение следует считать по отношению, а не подменять число уклона градусами.</p>
+ <table><thead><tr><th>Отношение подъёма к пробегу</th><th>Угол, примерно</th></tr></thead><tbody>
+ <tr><td>1:12</td><td>4,8°</td></tr><tr><td>2:12</td><td>9,5°</td></tr><tr><td>3:12</td><td>14,0°</td></tr><tr><td>4:12</td><td>18,4°</td></tr><tr><td>5:12</td><td>22,6°</td></tr><tr><td>6:12</td><td>26,6°</td></tr><tr><td>8:12</td><td>33,7°</td></tr><tr><td>12:12</td><td>45,0°</td></tr>
+ </tbody></table>
+ <p class="small">Значения округлены до 0,1°. Это справочные геометрические пересчёты отношения, а не таблица заводской калибровки угольника.</p>
+</section>
+<section id="metric">
+ <h2>Метрическая система: правила адаптации</h2>
+ <p>В этом руководстве линейные размеры приводятся в миллиметрах, сантиметрах или метрах. Для небольших деталей и разметки используется миллиметр; для размеров здания — метр.</p>
+ <ul>
+  <li>Уклон записывается как отношение двух величин в одинаковых единицах, например 125 мм : 300 мм.</li>
+  <li>Угол указывается в градусах (°).</li>
+  <li>Длину стропильной детали указывают в миллиметрах или метрах.</li>
+  <li>При расчёте нельзя смешивать миллиметры и метры без предварительного приведения к одной единице.</li>
+ </ul>
+ <div class="notice"><strong>О метрической адаптации.</strong> Числовые отношения из оригинальной методики можно сохранить безразмерными. Однако исходные дюймовые таблицы длин нельзя просто переименовать в миллиметровые: их необходимо пересчитать по исходным формулам и проверить на контрольных примерах. Такие таблицы будут добавляться после отдельной проверки.</div>
+</section>
+<section id="glossary">
+ <h2>Основные термины</h2>
+ <table><thead><tr><th>Обозначение</th><th>Русский термин</th><th>Назначение</th></tr></thead><tbody>
+ <tr><td>PIVOT</td><td>Точка поворота</td><td>Опорная точка при установке угла поворотом угольника.</td></tr>
+ <tr><td>COMMON</td><td>Рядовые стропила</td><td>Стропила, идущие от карниза к коньку в основном скате.</td></tr>
+ <tr><td>HIP</td><td>Накосное (диагональное) стропило</td><td>Элемент наружного наклонного ребра крыши.</td></tr>
+ <tr><td>VALLEY</td><td>Ендовное стропило</td><td>Элемент внутреннего пересечения двух скатов.</td></tr>
+ <tr><td>JACK RAFTER</td><td>Нарожник</td><td>Укороченное стропило, примыкающее к накосному или ендовному стропилу.</td></tr>
+ <tr><td>PLUMB CUT</td><td>Отвесный запил</td><td>Торцевой срез, соответствующий вертикальной плоскости при установленном положении стропила.</td></tr>
+ <tr><td>SEAT CUT</td><td>Опорный запил</td><td>Вырез для опирания стропила на мауэрлат или верхнюю обвязку.</td></tr>
+ </tbody></table>
+</section>
+<section id="contents">
+ <h2>Содержание руководства</h2>
+ <p>Материалы будут добавляться поэтапно. Каждый раздел будет содержать объяснение принципа, метрический расчёт, схему и практический пример.</p>
+ <ol>
+  <li><b>Основы и устройство угольника</b> — опубликована первая редакция.</li>
+  <li>Метод одного числа: установка угольника и чтение уклона.</li>
+  <li>Разметка рядовых стропил COMMON.</li>
+  <li>Накосные и ендовные стропила HIP-VAL.</li>
+  <li>Нарожники JACK RAFTERS.</li>
+  <li>Опорные и отвесные запилы.</li>
+  <li>Лестничная разметка.</li>
+  <li>Метрические таблицы и проверочные примеры.</li>
+ </ol>
+ <p class="small">Текущая публикация — начальная версия. Следующие разделы появятся после пересчёта и проверки примеров в метрических единицах.</p>
+</section>
+</article>
+<aside class="side">
+ <div class="side-card"><h3>Навигация</h3>
+  <a href="#start">Начало работы</a><a href="#parts">Устройство угольника</a><a href="#scales">Шкалы и уклоны</a><a href="#metric">Метрические единицы</a><a href="#glossary">Словарь терминов</a><a href="#contents">План руководства</a>
+ </div>
+ <div class="side-card"><h3>Обозначения</h3><p><span class="tag">мм</span> миллиметр</p><p><span class="tag">м</span> метр</p><p><span class="tag">°</span> градус</p><p><span class="tag">α</span> угол наклона</p></div>
+ <div class="side-card"><h3>О материале</h3><p class="small">Русскоязычное учебное руководство, подготовленное по мотивам технических принципов Swanson’s Little Blue Book. Не является официальным изданием Swanson Tool Co.</p></div>
+</aside>
+</div>
+</main>
+<footer><div class="wrap">Учебное руководство по применению разметочного угольника. Все размеры в метрической системе. Перед практическим раскроем проверяйте разметку и расчёты на конкретной конструкции.</div></footer>
+</body></html>
