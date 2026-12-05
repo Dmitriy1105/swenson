@@ -132,6 +132,7 @@ th{font-weight:750}
  .layout{grid-template-columns:minmax(0,1fr)}
  .side{display:none}
  .mobile-guide-nav{display:block;position:sticky;top:0;z-index:20;margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 12px rgba(23,43,77,.10)}
+ .mobile-guide-nav:not([open]) .mobile-guide-links{display:none}
  .mobile-guide-nav summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;cursor:pointer;color:var(--navy);font-weight:750}
  .mobile-guide-nav summary::-webkit-details-marker{display:none}
  .mobile-guide-nav summary:after{content:"⌄";font-size:1.2rem;color:var(--blue);margin-left:auto}
@@ -683,6 +684,7 @@ th{font-weight:750}
   mobileNavCurrent.textContent=area==='roof'?'Кровля':'Лестницы';
  }
  refreshMobileLinks('roof');
+ mobileNav.open=false; // Всегда сворачивать меню при первоначальной загрузке страницы
  function selectArea(area){
   const roof=area==='roof';
   roofPanel.hidden=!roof;stairsPanel.hidden=roof;
