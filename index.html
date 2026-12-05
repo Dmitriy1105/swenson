@@ -238,7 +238,7 @@ th{font-weight:750}
  <span class="tag">Раздел 02 · практическая разметка</span>
  <h2>Метод одного числа (One-Number Method)</h2>
  <p>Метод одного числа — описанный Swanson способ разметки, при котором для задания уклона используют одно числовое значение подъёма на стандартный горизонтальный пробег. Угольник устанавливают по этому значению, а его рабочая кромка помогает провести линию отвесного запила.</p>
- <figure class="diagram"><img src="assets/original/method-one-number.png?v=20261204-2" alt="Схема метрического треугольника уклона 5:12 и метода одного числа" loading="lazy"><figcaption>Схема геометрии 5:12: 125 мм подъёма на 300 мм горизонтального пробега. Положение шкалы и PIVOT проверяйте на конкретной модели инструмента.</figcaption></figure>
+ <figure class="diagram"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-src="assets/original/method-one-number.png?v=20261204-2" width="1448" height="1086" alt="Схема метрического треугольника уклона 5:12 и метода одного числа" loading="lazy" decoding="async"><noscript><img src="assets/original/method-one-number.png?v=20261204-2" width="1448" height="1086" alt="Схема метрического треугольника уклона 5:12 и метода одного числа"></noscript><figcaption>Схема геометрии 5:12: 125 мм подъёма на 300 мм горизонтального пробега. Положение шкалы и PIVOT проверяйте на конкретной модели инструмента.</figcaption></figure>
 
  <div class="notice"><strong>Главное:</strong> число уклона не является ни длиной стропила, ни углом в градусах. Это безразмерное отношение вертикального подъёма к горизонтальному пробегу. Например, отношение 5:12 означает 5 равных частей подъёма на 12 таких же частей горизонтального пробега.</div>
  <h3>Метрический пример для уклона 5:12</h3>
@@ -673,6 +673,25 @@ th{font-weight:750}
 </button>
 <script>
 (function(){
+ const deferredImage=document.querySelector('img[data-src]');
+ function loadDeferredImage(img){
+  if(!img||img.dataset.loaded==='true')return;
+  img.src=img.dataset.src;
+  img.dataset.loaded='true';
+  img.removeAttribute('data-src');
+ }
+ if(deferredImage){
+  if('IntersectionObserver' in window){
+   const imageObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+     if(entry.isIntersecting){loadDeferredImage(entry.target);imageObserver.disconnect();}
+    });
+   },{rootMargin:'500px 0px'});
+   imageObserver.observe(deferredImage);
+  }else{
+   loadDeferredImage(deferredImage);
+  }
+ }
  const dialog=document.getElementById('imageViewer');
  const roofTab=document.getElementById('roofTab'),stairsTab=document.getElementById('stairsTab');
  const areaRoofTab=document.getElementById('areaRoofTab'),areaStairsTab=document.getElementById('areaStairsTab');
