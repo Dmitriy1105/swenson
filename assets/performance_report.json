@@ -1,0 +1,655 @@
+{
+    "project": "SWENSON Mobile QA",
+    "module": "Performance Analyzer",
+    "version": "1.2",
+    "timestamp": "2026-12-05T21:12:36.518735",
+    "test_environment": {
+        "browser": "Chromium",
+        "engine": "Playwright",
+        "server": "Remote HTTPS",
+        "test_source": "REAL_WEBSITE",
+        "warmup_runs": 1,
+        "measured_runs_per_device": 3,
+        "devices_tested": 5
+    },
+    "comparison": [
+        {
+            "device": "iPhone 13",
+            "viewport": "390x664",
+            "repetitions": 3,
+            "ttfb_median_ms": 311.8,
+            "ttfb_p95_ms": 316.8,
+            "dom_median_ms": 1006.2,
+            "dom_p95_ms": 1201.4,
+            "load_median_ms": 1006.6,
+            "load_p95_ms": 1201.6,
+            "transfer_median_kb": 29.92,
+            "requests_median": 1,
+            "js_errors": 0,
+            "network_errors": 0,
+            "http_errors": 0
+        },
+        {
+            "device": "iPhone 14",
+            "viewport": "390x664",
+            "repetitions": 3,
+            "ttfb_median_ms": 304.7,
+            "ttfb_p95_ms": 623.5,
+            "dom_median_ms": 955.4,
+            "dom_p95_ms": 1046.5,
+            "load_median_ms": 955.5,
+            "load_p95_ms": 1046.8,
+            "transfer_median_kb": 29.92,
+            "requests_median": 1,
+            "js_errors": 0,
+            "network_errors": 0,
+            "http_errors": 0
+        },
+        {
+            "device": "Pixel 7",
+            "viewport": "412x839",
+            "repetitions": 3,
+            "ttfb_median_ms": 598.3,
+            "ttfb_p95_ms": 1599.1,
+            "dom_median_ms": 1697.1,
+            "dom_p95_ms": 2275.2,
+            "load_median_ms": 1697.4,
+            "load_p95_ms": 2275.8,
+            "transfer_median_kb": 29.92,
+            "requests_median": 1,
+            "js_errors": 0,
+            "network_errors": 0,
+            "http_errors": 0
+        },
+        {
+            "device": "Galaxy S9+",
+            "viewport": "320x658",
+            "repetitions": 3,
+            "ttfb_median_ms": 606.3,
+            "ttfb_p95_ms": 608.7,
+            "dom_median_ms": 1316.1,
+            "dom_p95_ms": 3258,
+            "load_median_ms": 1316.2,
+            "load_p95_ms": 3258.2,
+            "transfer_median_kb": 29.92,
+            "requests_median": 1,
+            "js_errors": 0,
+            "network_errors": 0,
+            "http_errors": 0
+        },
+        {
+            "device": "iPad Mini",
+            "viewport": "768x1024",
+            "repetitions": 3,
+            "ttfb_median_ms": 289.9,
+            "ttfb_p95_ms": 309.2,
+            "dom_median_ms": 8123.1,
+            "dom_p95_ms": 8642.1,
+            "load_median_ms": 8123.3,
+            "load_p95_ms": 8642.3,
+            "transfer_median_kb": 29.92,
+            "requests_median": 2,
+            "js_errors": 0,
+            "network_errors": 0,
+            "http_errors": 0
+        }
+    ],
+    "raw_measurements": {
+        "iPhone 13": {
+            "device": "iPhone 13",
+            "viewport": {
+                "width": 390,
+                "height": 664
+            },
+            "repetitions": 3,
+            "warmup_runs": 1,
+            "warmup_status": "SUCCESS",
+            "warmup_error": null,
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "runs": [
+                {
+                    "iteration": 1,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 864.26,
+                    "timing": {
+                        "ttfb_ms": 316.80000000074506,
+                        "dom_content_loaded_ms": 771.5,
+                        "load_complete_ms": 771.5999999977648,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 2,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1113.98,
+                    "timing": {
+                        "ttfb_ms": 311.80000000074506,
+                        "dom_content_loaded_ms": 1006.1999999992549,
+                        "load_complete_ms": 1006.5999999977648,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 3,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1291.74,
+                    "timing": {
+                        "ttfb_ms": 291.69999999925494,
+                        "dom_content_loaded_ms": 1201.4000000022352,
+                        "load_complete_ms": 1201.6000000014901,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                }
+            ]
+        },
+        "iPhone 14": {
+            "device": "iPhone 14",
+            "viewport": {
+                "width": 390,
+                "height": 664
+            },
+            "repetitions": 3,
+            "warmup_runs": 1,
+            "warmup_status": "SUCCESS",
+            "warmup_error": null,
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "runs": [
+                {
+                    "iteration": 1,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 842.65,
+                    "timing": {
+                        "ttfb_ms": 304.69999999925494,
+                        "dom_content_loaded_ms": 757.3000000007451,
+                        "load_complete_ms": 757.3999999985099,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 2,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1052.47,
+                    "timing": {
+                        "ttfb_ms": 295.1000000014901,
+                        "dom_content_loaded_ms": 955.3999999985099,
+                        "load_complete_ms": 955.5,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 3,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1133.67,
+                    "timing": {
+                        "ttfb_ms": 623.5,
+                        "dom_content_loaded_ms": 1046.5,
+                        "load_complete_ms": 1046.800000000745,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                }
+            ]
+        },
+        "Pixel 7": {
+            "device": "Pixel 7",
+            "viewport": {
+                "width": 412,
+                "height": 839
+            },
+            "repetitions": 3,
+            "warmup_runs": 1,
+            "warmup_status": "SUCCESS",
+            "warmup_error": null,
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "runs": [
+                {
+                    "iteration": 1,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 2372.38,
+                    "timing": {
+                        "ttfb_ms": 1599.0999999977648,
+                        "dom_content_loaded_ms": 2275.2000000029802,
+                        "load_complete_ms": 2275.800000000745,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 2,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1783.35,
+                    "timing": {
+                        "ttfb_ms": 294.30000000074506,
+                        "dom_content_loaded_ms": 1697.0999999977648,
+                        "load_complete_ms": 1697.3999999985099,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 3,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1373.34,
+                    "timing": {
+                        "ttfb_ms": 598.2999999970198,
+                        "dom_content_loaded_ms": 1280.800000000745,
+                        "load_complete_ms": 1280.8999999985099,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                }
+            ]
+        },
+        "Galaxy S9+": {
+            "device": "Galaxy S9+",
+            "viewport": {
+                "width": 320,
+                "height": 658
+            },
+            "repetitions": 3,
+            "warmup_runs": 1,
+            "warmup_status": "SUCCESS",
+            "warmup_error": null,
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "runs": [
+                {
+                    "iteration": 1,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1404.89,
+                    "timing": {
+                        "ttfb_ms": 608.7000000029802,
+                        "dom_content_loaded_ms": 1316.1000000014901,
+                        "load_complete_ms": 1316.2000000029802,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 2,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 1312.88,
+                    "timing": {
+                        "ttfb_ms": 586.1999999992549,
+                        "dom_content_loaded_ms": 1207.5,
+                        "load_complete_ms": 1208.300000000745,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 3,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 3342.31,
+                    "timing": {
+                        "ttfb_ms": 606.2999999970198,
+                        "dom_content_loaded_ms": 3258,
+                        "load_complete_ms": 3258.199999999255,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 1,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        }
+                    ]
+                }
+            ]
+        },
+        "iPad Mini": {
+            "device": "iPad Mini",
+            "viewport": {
+                "width": 768,
+                "height": 1024
+            },
+            "repetitions": 3,
+            "warmup_runs": 1,
+            "warmup_status": "SUCCESS",
+            "warmup_error": null,
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "runs": [
+                {
+                    "iteration": 1,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 8729.5,
+                    "timing": {
+                        "ttfb_ms": 289.9000000022352,
+                        "dom_content_loaded_ms": 8642.099999997765,
+                        "load_complete_ms": 8642.300000000745,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 2,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        },
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/assets/original/method-one-number.png?v=20261204-2",
+                            "method": "GET",
+                            "resource_type": "image"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 2,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 8210.81,
+                    "timing": {
+                        "ttfb_ms": 309.19999999925494,
+                        "dom_content_loaded_ms": 8123.099999997765,
+                        "load_complete_ms": 8123.29999999702,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 2,
+                    "responses_count": 1,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        },
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/assets/original/method-one-number.png?v=20261204-2",
+                            "method": "GET",
+                            "resource_type": "image"
+                        }
+                    ]
+                },
+                {
+                    "iteration": 3,
+                    "status": "SUCCESS",
+                    "success": true,
+                    "http_status": 200,
+                    "navigation_error": null,
+                    "elapsed_ms": 7627.46,
+                    "timing": {
+                        "ttfb_ms": 289.30000000074506,
+                        "dom_content_loaded_ms": 7541.39999999851,
+                        "load_complete_ms": 7541.60000000149,
+                        "transfer_size_bytes": 30634,
+                        "encoded_body_size_bytes": 30334,
+                        "resource_count": 0,
+                        "ready_state": "complete"
+                    },
+                    "requests_count": 2,
+                    "responses_count": 2,
+                    "failed_requests": [],
+                    "http_errors": [],
+                    "javascript_errors": [],
+                    "console_errors": [],
+                    "requests": [
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/",
+                            "method": "GET",
+                            "resource_type": "document"
+                        },
+                        {
+                            "url": "https://dmitriy1105.github.io/swenson/assets/original/method-one-number.png?v=20261204-2",
+                            "method": "GET",
+                            "resource_type": "image"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "summary": {
+        "devices_tested": 5,
+        "total_measurements": 15,
+        "total_requests": 18,
+        "total_js_errors": 0,
+        "total_network_errors": 0,
+        "total_http_errors": 0
+    },
+    "limitations": [
+        "Local HTTP fixture or selected real website",
+        "Single Chromium engine",
+        "Emulated device profiles",
+        "P95 is exploratory and depends on the number of repetitions",
+        "No real-device CPU or network throttling",
+        "Transfer size depends on browser cache and resource timing"
+    ]
+}

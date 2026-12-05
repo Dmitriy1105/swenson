@@ -1,0 +1,3667 @@
+{
+    "project": "SWENSON Mobile QA",
+    "module": "Unified QA Engine",
+    "version": "1.0",
+    "timestamp": "2026-12-05T21:12:36.794753",
+    "test_environment": {
+        "source": "REAL_WEBSITE",
+        "browser": "Chromium",
+        "engine": "Playwright"
+    },
+    "components": {
+        "DOM": {
+            "version": "1.0",
+            "input": "C:\\apex\\APEX\\МИФИ\\СНО\\betta_test\\SWENSON_Mobile_QA\\smoke_tests\\dom_analyzer_summary.json"
+        },
+        "VISUAL": {
+            "version": "1.1",
+            "input": "C:\\apex\\APEX\\МИФИ\\СНО\\betta_test\\SWENSON_Mobile_QA\\visual_qa\\reports\\visual_qa_report.json"
+        },
+        "PERFORMANCE": {
+            "version": "1.2",
+            "input": "C:\\apex\\APEX\\МИФИ\\СНО\\betta_test\\SWENSON_Mobile_QA\\performance\\reports\\performance_report.json"
+        }
+    },
+    "summary": {
+        "total_findings": 95,
+        "before_deduplication": 1083,
+        "duplicates_removed": 988,
+        "by_source": {
+            "DOM": 9,
+            "VISUAL": 86
+        },
+        "by_category": {
+            "OVERFLOW": 6,
+            "BUTTON_SIZE": 3,
+            "ELEMENT_BOUNDS": 86
+        },
+        "by_priority": {
+            "HIGH": 6,
+            "MEDIUM": 3,
+            "REVIEW": 86
+        },
+        "by_device": {
+            "iPhone 13": 29,
+            "iPhone 14": 20,
+            "Pixel 7": 20,
+            "Galaxy S9+": 26
+        },
+        "modules": {
+            "DOM": {
+                "version": "1.0",
+                "findings": 216
+            },
+            "VISUAL": {
+                "version": "1.1",
+                "findings": 867
+            },
+            "PERFORMANCE": {
+                "version": "1.2",
+                "findings": 0
+            }
+        }
+    },
+    "issues": [
+        {
+            "issue_id": "238D3EBD62CF",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "OVERFLOW",
+            "element": "TABLE",
+            "description": "Element exceeds viewport right boundary",
+            "severity": "HIGH",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "OVERFLOW",
+                "element": "TABLE",
+                "description": "Element exceeds viewport right boundary",
+                "severity": "HIGH"
+            },
+            "priority": "HIGH"
+        },
+        {
+            "issue_id": "107B5452ECD1",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "OVERFLOW",
+            "element": "THEAD",
+            "description": "Element exceeds viewport right boundary",
+            "severity": "HIGH",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "OVERFLOW",
+                "element": "THEAD",
+                "description": "Element exceeds viewport right boundary",
+                "severity": "HIGH"
+            },
+            "priority": "HIGH"
+        },
+        {
+            "issue_id": "0FCA1828F2E8",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "OVERFLOW",
+            "element": "TR",
+            "description": "Element exceeds viewport right boundary",
+            "severity": "HIGH",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "OVERFLOW",
+                "element": "TR",
+                "description": "Element exceeds viewport right boundary",
+                "severity": "HIGH"
+            },
+            "priority": "HIGH"
+        },
+        {
+            "issue_id": "925D34163B4A",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "OVERFLOW",
+            "element": "TH",
+            "description": "Element exceeds viewport right boundary",
+            "severity": "HIGH",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "OVERFLOW",
+                "element": "TH",
+                "description": "Element exceeds viewport right boundary",
+                "severity": "HIGH"
+            },
+            "priority": "HIGH"
+        },
+        {
+            "issue_id": "53D7C06D123C",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "OVERFLOW",
+            "element": "TBODY",
+            "description": "Element exceeds viewport right boundary",
+            "severity": "HIGH",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "OVERFLOW",
+                "element": "TBODY",
+                "description": "Element exceeds viewport right boundary",
+                "severity": "HIGH"
+            },
+            "priority": "HIGH"
+        },
+        {
+            "issue_id": "11E3F244A230",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "OVERFLOW",
+            "element": "TD",
+            "description": "Element exceeds viewport right boundary",
+            "severity": "HIGH",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "OVERFLOW",
+                "element": "TD",
+                "description": "Element exceeds viewport right boundary",
+                "severity": "HIGH"
+            },
+            "priority": "HIGH"
+        },
+        {
+            "issue_id": "B2BAC0DBA331",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "BUTTON_SIZE",
+            "element": "button",
+            "description": "149.8 x 42.0 px",
+            "severity": "MEDIUM",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "BUTTON_SIZE",
+                "element": "button",
+                "description": "149.8 x 42.0 px",
+                "severity": "MEDIUM"
+            },
+            "priority": "MEDIUM"
+        },
+        {
+            "issue_id": "AF2B1E9408CA",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "BUTTON_SIZE",
+            "element": "input",
+            "description": "0.0 x 0.0 px",
+            "severity": "MEDIUM",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "BUTTON_SIZE",
+                "element": "input",
+                "description": "0.0 x 0.0 px",
+                "severity": "MEDIUM"
+            },
+            "priority": "MEDIUM"
+        },
+        {
+            "issue_id": "518A4C402830",
+            "source": "DOM",
+            "device": "iPhone 13",
+            "category": "BUTTON_SIZE",
+            "element": "button",
+            "description": "0.0 x 0.0 px",
+            "severity": "MEDIUM",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "category": "BUTTON_SIZE",
+                "element": "button",
+                "description": "0.0 x 0.0 px",
+                "severity": "MEDIUM"
+            },
+            "priority": "MEDIUM"
+        },
+        {
+            "issue_id": "E8F7012E07E0",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "table",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "table",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4637.796875,
+                    "width": 620.0,
+                    "height": 357.328125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "table",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "0DF9E3B39DAF",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "thead",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "thead",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4319.671875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "thead",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "1C09F8A4F699",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tr",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tr",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4319.671875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tr",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "206DB134CA70",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=437.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 437.828125,
+                    "bottom": 4319.671875,
+                    "width": 401.828125,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "CD737FF6BBD1",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4319.671875,
+                    "width": 218.171875,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "C18DE281E7A0",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tbody",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tbody",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4319.671875,
+                    "right": 656.0,
+                    "bottom": 4637.296875,
+                    "width": 620.0,
+                    "height": 317.625
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tbody",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "B713C3F53C30",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=437.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4319.671875,
+                    "right": 437.828125,
+                    "bottom": 4359.375,
+                    "width": 401.828125,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "873BEA7319D4",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 4319.671875,
+                    "right": 656.0,
+                    "bottom": 4359.375,
+                    "width": 218.171875,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "64B39CE40A5F",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=534.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 10865.640625,
+                    "right": 534.84375,
+                    "bottom": 10904.84375,
+                    "width": 498.84375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "A6958B88A83B",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=534.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 10904.84375,
+                    "right": 534.84375,
+                    "bottom": 10944.546875,
+                    "width": 498.84375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "18A6A3E260A5",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=422.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 13569.828125,
+                    "right": 422.15625,
+                    "bottom": 13609.03125,
+                    "width": 386.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "435C38069056",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=547.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 13569.828125,
+                    "right": 547.21875,
+                    "bottom": 13609.03125,
+                    "width": 125.0625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "C7F80FCE0320",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=422.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 13609.03125,
+                    "right": 422.15625,
+                    "bottom": 13648.734375,
+                    "width": 386.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "64D49C8D4D27",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=547.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 13609.03125,
+                    "right": 547.21875,
+                    "bottom": 13648.734375,
+                    "width": 125.0625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "8C573EDAE345",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=481.1, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 18432.0,
+                    "right": 481.109375,
+                    "bottom": 18471.203125,
+                    "width": 445.109375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "F7435D637129",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=481.1, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 18471.203125,
+                    "right": 481.109375,
+                    "bottom": 18510.90625,
+                    "width": 445.109375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "F3F62DCBD824",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=504.3, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 23825.125,
+                    "right": 504.28125,
+                    "bottom": 23909.734375,
+                    "width": 151.65625,
+                    "height": 84.609375
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "284CDE0CED39",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=504.3, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 23909.734375,
+                    "right": 504.28125,
+                    "bottom": 23949.4375,
+                    "width": 151.65625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "47E633D51127",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=531.4, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 25911.5625,
+                    "right": 531.390625,
+                    "bottom": 25950.765625,
+                    "width": 170.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "667F884C4BBA",
+            "source": "VISUAL",
+            "device": "iPhone 13",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=531.4, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 13",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 25950.765625,
+                    "right": 531.390625,
+                    "bottom": 25990.46875,
+                    "width": 170.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "5C45C8A7A0E3",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "table",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "table",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4637.796875,
+                    "width": 620.0,
+                    "height": 357.328125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "table",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "7F60278D79D5",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "thead",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "thead",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4319.671875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "thead",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "6F8A7F2C293F",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tr",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tr",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4319.671875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tr",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "AC8CDAF612E3",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=437.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4280.46875,
+                    "right": 437.828125,
+                    "bottom": 4319.671875,
+                    "width": 401.828125,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "8CE5E73EEF7D",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 4280.46875,
+                    "right": 656.0,
+                    "bottom": 4319.671875,
+                    "width": 218.171875,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "08D58EE1E292",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tbody",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tbody",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4319.671875,
+                    "right": 656.0,
+                    "bottom": 4637.296875,
+                    "width": 620.0,
+                    "height": 317.625
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tbody",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "4CF60015AB07",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=437.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4319.671875,
+                    "right": 437.828125,
+                    "bottom": 4359.375,
+                    "width": 401.828125,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "3E78989568F9",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=656.0, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 4319.671875,
+                    "right": 656.0,
+                    "bottom": 4359.375,
+                    "width": 218.171875,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "F9A3B1B77865",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=534.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 10865.640625,
+                    "right": 534.84375,
+                    "bottom": 10904.84375,
+                    "width": 498.84375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "D708C2292E44",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=534.8, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 10904.84375,
+                    "right": 534.84375,
+                    "bottom": 10944.546875,
+                    "width": 498.84375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "CBE05ECA9826",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=422.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 13569.828125,
+                    "right": 422.15625,
+                    "bottom": 13609.03125,
+                    "width": 386.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "ED409EADA0CC",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=547.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 13569.828125,
+                    "right": 547.21875,
+                    "bottom": 13609.03125,
+                    "width": 125.0625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "0F79FE2EAB3A",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=422.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 13609.03125,
+                    "right": 422.15625,
+                    "bottom": 13648.734375,
+                    "width": 386.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "9C44C6030FAC",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=547.2, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 13609.03125,
+                    "right": 547.21875,
+                    "bottom": 13648.734375,
+                    "width": 125.0625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "820E522C0A6C",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=481.1, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 18432.0,
+                    "right": 481.109375,
+                    "bottom": 18471.203125,
+                    "width": 445.109375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "DBF918B48AAD",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=481.1, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 18471.203125,
+                    "right": 481.109375,
+                    "bottom": 18510.90625,
+                    "width": 445.109375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "7C3AD86C45DD",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=504.3, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 23825.125,
+                    "right": 504.28125,
+                    "bottom": 23909.734375,
+                    "width": 151.65625,
+                    "height": 84.609375
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "D7C7551AE7A8",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=504.3, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 23909.734375,
+                    "right": 504.28125,
+                    "bottom": 23949.4375,
+                    "width": 151.65625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "B67DE45C3069",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=531.4, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 25911.5625,
+                    "right": 531.390625,
+                    "bottom": 25950.765625,
+                    "width": 170.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "8EB339A53A14",
+            "source": "VISUAL",
+            "device": "iPhone 14",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=531.4, viewport=390",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "iPhone 14",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=390",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 25950.765625,
+                    "right": 531.390625,
+                    "bottom": 25990.46875,
+                    "width": 170.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 390,
+                    "height": 664
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "46BAF85EC688",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "table",
+            "description": "right=656.0, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "table",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4042.71875,
+                    "right": 656.0,
+                    "bottom": 4400.046875,
+                    "width": 620.0,
+                    "height": 357.328125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "table",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "2E2F6AD1097B",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "thead",
+            "description": "right=656.0, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "thead",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4042.71875,
+                    "right": 656.0,
+                    "bottom": 4081.921875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "thead",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "453D83C065CC",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tr",
+            "description": "right=656.0, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tr",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4042.71875,
+                    "right": 656.0,
+                    "bottom": 4081.921875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tr",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "10C480C02C4E",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=437.8, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4042.71875,
+                    "right": 437.828125,
+                    "bottom": 4081.921875,
+                    "width": 401.828125,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "F822CFB9D99F",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=656.0, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 4042.71875,
+                    "right": 656.0,
+                    "bottom": 4081.921875,
+                    "width": 218.171875,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "7AD0BB83E0E1",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tbody",
+            "description": "right=656.0, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tbody",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4081.921875,
+                    "right": 656.0,
+                    "bottom": 4399.546875,
+                    "width": 620.0,
+                    "height": 317.625
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tbody",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "8DF08E17B315",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=437.8, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 4081.921875,
+                    "right": 437.828125,
+                    "bottom": 4121.625,
+                    "width": 401.828125,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "0E5E868B60C0",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=656.0, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 4081.921875,
+                    "right": 656.0,
+                    "bottom": 4121.625,
+                    "width": 218.171875,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "9F609317D4F7",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=534.8, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 10256.859375,
+                    "right": 534.84375,
+                    "bottom": 10296.0625,
+                    "width": 498.84375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "2BFF8583C8B3",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=534.8, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 10296.0625,
+                    "right": 534.84375,
+                    "bottom": 10335.765625,
+                    "width": 498.84375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "2B003802387D",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=422.2, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 12908.265625,
+                    "right": 422.15625,
+                    "bottom": 12947.46875,
+                    "width": 386.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "37EB12DF62C6",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=547.2, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 12908.265625,
+                    "right": 547.21875,
+                    "bottom": 12947.46875,
+                    "width": 125.0625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "22EC8A29E178",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=422.2, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 12947.46875,
+                    "right": 422.15625,
+                    "bottom": 12987.171875,
+                    "width": 386.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "E338657F6470",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=547.2, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 12947.46875,
+                    "right": 547.21875,
+                    "bottom": 12987.171875,
+                    "width": 125.0625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "47695989BDC7",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=481.1, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 17532.375,
+                    "right": 481.109375,
+                    "bottom": 17571.578125,
+                    "width": 445.109375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "43A2A7613685",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=481.1, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 17571.578125,
+                    "right": 481.109375,
+                    "bottom": 17611.28125,
+                    "width": 445.109375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "6E42B3AFD648",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=504.3, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 22707.765625,
+                    "right": 504.28125,
+                    "bottom": 22792.375,
+                    "width": 151.65625,
+                    "height": 84.609375
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "6C94EBA28F2B",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=504.3, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 22792.375,
+                    "right": 504.28125,
+                    "bottom": 22832.078125,
+                    "width": 151.65625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "B4479CB00097",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=531.4, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 24767.8125,
+                    "right": 531.390625,
+                    "bottom": 24807.015625,
+                    "width": 170.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "F4D73539C326",
+            "source": "VISUAL",
+            "device": "Pixel 7",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=531.4, viewport=412",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Pixel 7",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=412",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 24807.015625,
+                    "right": 531.390625,
+                    "bottom": 24846.71875,
+                    "width": 170.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 412,
+                    "height": 839
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "C894B500316B",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "table",
+            "description": "right=656.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "table",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 5261.484375,
+                    "right": 656.0,
+                    "bottom": 5618.8125,
+                    "width": 620.0,
+                    "height": 357.328125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "table",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "18D4E24A648D",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "thead",
+            "description": "right=656.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "thead",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 5261.484375,
+                    "right": 656.0,
+                    "bottom": 5300.6875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "thead",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "7E9CBBC03C48",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tr",
+            "description": "right=656.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tr",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 5261.484375,
+                    "right": 656.0,
+                    "bottom": 5300.6875,
+                    "width": 620.0,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tr",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "364870611DCB",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=437.8, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 5261.484375,
+                    "right": 437.828125,
+                    "bottom": 5300.6875,
+                    "width": 401.828125,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "2E44FAE316B0",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=656.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 5261.484375,
+                    "right": 656.0,
+                    "bottom": 5300.6875,
+                    "width": 218.171875,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "885C7E279039",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "tbody",
+            "description": "right=656.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "tbody",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 5300.6875,
+                    "right": 656.0,
+                    "bottom": 5618.3125,
+                    "width": 620.0,
+                    "height": 317.625
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "tbody",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "E9EFC599CE50",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=437.8, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=437.8, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 5300.6875,
+                    "right": 437.828125,
+                    "bottom": 5340.390625,
+                    "width": 401.828125,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "2A14C668E6E9",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=656.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=656.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 437.828125,
+                    "y": 5300.6875,
+                    "right": 656.0,
+                    "bottom": 5340.390625,
+                    "width": 218.171875,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "ADEBCE3EA520",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=534.8, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 13365.65625,
+                    "right": 534.84375,
+                    "bottom": 13404.859375,
+                    "width": 498.84375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "1DA8E973A2DF",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=534.8, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=534.8, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 13404.859375,
+                    "right": 534.84375,
+                    "bottom": 13444.5625,
+                    "width": 498.84375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "68CCC494F619",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=422.2, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 16822.46875,
+                    "right": 422.15625,
+                    "bottom": 16861.671875,
+                    "width": 386.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "526DFE329A96",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=547.2, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 16822.46875,
+                    "right": 547.21875,
+                    "bottom": 16861.671875,
+                    "width": 125.0625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "34DD06463053",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=422.2, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=422.2, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 16861.671875,
+                    "right": 422.15625,
+                    "bottom": 16901.375,
+                    "width": 386.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "A78DF6675ACF",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=547.2, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=547.2, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 422.15625,
+                    "y": 16861.671875,
+                    "right": 547.21875,
+                    "bottom": 16901.375,
+                    "width": 125.0625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "C73EF7A3AB93",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=481.1, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 22679.484375,
+                    "right": 481.109375,
+                    "bottom": 22718.6875,
+                    "width": 445.109375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "27238E0D3739",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=481.1, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=481.1, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 22718.6875,
+                    "right": 481.109375,
+                    "bottom": 22758.390625,
+                    "width": 445.109375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "467DFFC680A9",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=352.6, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=352.6, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 283.828125,
+                    "y": 29562.734375,
+                    "right": 352.625,
+                    "bottom": 29647.34375,
+                    "width": 68.796875,
+                    "height": 84.609375
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "74259217FCC3",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=504.3, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 29562.734375,
+                    "right": 504.28125,
+                    "bottom": 29647.34375,
+                    "width": 151.65625,
+                    "height": 84.609375
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "73A63C67167B",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=352.6, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=352.6, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 283.828125,
+                    "y": 29647.34375,
+                    "right": 352.625,
+                    "bottom": 29687.046875,
+                    "width": 68.796875,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "DD56D18AB456",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=504.3, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=504.3, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 352.625,
+                    "y": 29647.34375,
+                    "right": 504.28125,
+                    "bottom": 29687.046875,
+                    "width": 151.65625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "6C0ED442F609",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=361.2, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=361.2, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 32075.140625,
+                    "right": 361.234375,
+                    "bottom": 32114.34375,
+                    "width": 325.234375,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "9669DA9490AD",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=531.4, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 32075.140625,
+                    "right": 531.390625,
+                    "bottom": 32114.34375,
+                    "width": 170.15625,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "80CA023AD1AF",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=361.2, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=361.2, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 36.0,
+                    "y": 32114.34375,
+                    "right": 361.234375,
+                    "bottom": 32154.046875,
+                    "width": 325.234375,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "1DFB0A57D2A3",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=531.4, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=531.4, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 361.234375,
+                    "y": 32114.34375,
+                    "right": 531.390625,
+                    "bottom": 32154.046875,
+                    "width": 170.15625,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "CDAAE51792A7",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "th",
+            "description": "right=382.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "th",
+                "id": "",
+                "class": "",
+                "description": "right=382.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 183.734375,
+                    "y": 33119.171875,
+                    "right": 381.953125,
+                    "bottom": 33158.375,
+                    "width": 198.21875,
+                    "height": 39.203125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "th",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        },
+        {
+            "issue_id": "C93F92A4BF3A",
+            "source": "VISUAL",
+            "device": "Galaxy S9+",
+            "category": "ELEMENT_BOUNDS",
+            "element": "td",
+            "description": "right=382.0, viewport=320",
+            "severity": "REVIEW",
+            "status": "NEEDS_INSPECTION",
+            "raw_data": {
+                "device": "Galaxy S9+",
+                "category": "ELEMENT_BOUNDS",
+                "element": "td",
+                "id": "",
+                "class": "",
+                "description": "right=382.0, viewport=320",
+                "severity": "REVIEW",
+                "status": "NEEDS_INSPECTION",
+                "coordinates": {
+                    "x": 183.734375,
+                    "y": 33158.375,
+                    "right": 381.953125,
+                    "bottom": 33198.078125,
+                    "width": 198.21875,
+                    "height": 39.703125
+                },
+                "viewport": {
+                    "width": 320,
+                    "height": 658
+                },
+                "overflow_directions": [
+                    "справа",
+                    "снизу"
+                ],
+                "selector": "td",
+                "coordinates_verified": false,
+                "dom_coordinates_available": true
+            },
+            "priority": "REVIEW"
+        }
+    ],
+    "limitations": [
+        "Test source is selected centrally in CELL 00B",
+        "DOM source schema was normalized from available fields",
+        "Findings require manual validation",
+        "Performance metrics are not automatically classified as defects",
+        "Similar findings from different modules are preserved",
+        "Device profiles are Chromium emulations"
+    ]
+}

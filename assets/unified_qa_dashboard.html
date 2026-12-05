@@ -1,0 +1,1117 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>SWENSON Mobile QA Dashboard</title>
+
+<style>
+
+:root {
+    --sidebar: #20232f;
+    --sidebar-hover: #34394a;
+    --primary: #1677e8;
+    --background: #f3f5f9;
+    --card: #ffffff;
+    --text: #263247;
+    --muted: #8b95a7;
+    --border: #e8ebf0;
+    --green: #18a987;
+    --red: #e35469;
+    --orange: #e7a33b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 245px;
+    background: var(--sidebar);
+    color: white;
+    flex-shrink: 0;
+    padding: 22px 14px;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: 700;
+    padding: 10px 14px 30px;
+}
+
+.brand span {
+    color: #55a5ff;
+}
+
+.sidebar-label {
+    color: #858da0;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin: 25px 14px 9px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 7px;
+    margin-bottom: 4px;
+    color: #d5d9e3;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: var(--sidebar-hover);
+    color: white;
+}
+
+.nav-item.active {
+    border-left: 3px solid #4b9bff;
+}
+
+/* MAIN */
+
+.main {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    height: 65px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.topbar-title {
+    font-weight: 600;
+}
+
+.local-badge {
+    background: #e5f7f0;
+    color: #138c65;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.content {
+    padding: 28px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 15px;
+}
+
+h1 {
+    font-size: 25px;
+    margin: 0 0 6px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* KPI CARDS */
+
+.kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-bottom: 22px;
+}
+
+.kpi {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 9px #17243b08;
+}
+
+.kpi-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    background: #eaf2ff;
+}
+
+.kpi-label {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.kpi-value {
+    font-size: 29px;
+    font-weight: 700;
+    margin-top: 3px;
+}
+
+/* ANALYTICS */
+
+.analytics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.panel {
+    background: white;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 2px 9px #17243b08;
+    min-width: 0;
+}
+
+.panel-title {
+    font-size: 17px;
+    font-weight: 650;
+    margin-bottom: 5px;
+}
+
+.panel-subtitle {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 23px;
+}
+
+.bar-row {
+    margin-bottom: 18px;
+}
+
+.bar-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.bar-track {
+    height: 9px;
+    background: #edf0f5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: #3287e8;
+    border-radius: 10px;
+}
+
+.bar-fill.visual {
+    background: #17a88d;
+}
+
+.bar-fill.performance {
+    background: #e6a13b;
+}
+
+/* ISSUE REGISTER */
+
+.issues-panel {
+    background: white;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 2px 9px #17243b08;
+}
+
+.issues-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 17px;
+}
+
+input, select {
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+    color: var(--text);
+    font-size: 13px;
+    min-width: 125px;
+}
+
+input {
+    min-width: 220px;
+}
+
+button {
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-secondary {
+    background: #edf2f8;
+    color: #34445d;
+}
+
+.btn-active {
+    background: #293342;
+    color: white;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+th {
+    background: #f0f2f6;
+    color: #4d586b;
+    font-weight: 650;
+    text-align: left;
+    padding: 14px 12px;
+}
+
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+tr:hover td {
+    background: #f9fbfe;
+}
+
+.pill {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.pill-dom {
+    background: #e8f1ff;
+    color: #2468b6;
+}
+
+.pill-visual {
+    background: #e1f7ef;
+    color: #168765;
+}
+
+.pill-performance {
+    background: #fff0d9;
+    color: #b77b18;
+}
+
+.pill-low {
+    background: #e8f6ef;
+    color: #20845d;
+}
+
+.pill-medium {
+    background: #fff0d9;
+    color: #ad761b;
+}
+
+.pill-review {
+    background: #eef0f5;
+    color: #667085;
+}
+
+.kanban {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.kanban-column {
+    background: #f5f7fa;
+    padding: 14px;
+    border-radius: 8px;
+    min-height: 150px;
+}
+
+.kanban-card {
+    background: white;
+    padding: 13px;
+    margin-top: 10px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    font-size: 12px;
+}
+
+.kanban-card strong {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.empty {
+    text-align: center;
+    color: var(--muted);
+    padding: 35px;
+}
+
+.footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    padding: 25px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .kpis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:700px) {
+
+    .sidebar {
+        width: 58px;
+        padding: 12px 5px;
+    }
+
+    .brand {
+        font-size: 0;
+        padding: 10px 7px 25px;
+    }
+
+    .brand span {
+        font-size: 18px;
+    }
+
+    .sidebar-label,
+    .nav-text {
+        display: none;
+    }
+
+    .nav-item {
+        justify-content: center;
+        padding: 13px 5px;
+    }
+
+    .content {
+        padding: 14px;
+    }
+
+    .analytics {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        padding: 0 14px;
+    }
+
+    .kpis {
+        gap: 9px;
+    }
+
+    .kpi {
+        padding: 12px;
+        gap: 9px;
+    }
+
+    .kpi-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    .kpi-value {
+        font-size: 22px;
+    }
+
+    .kanban {
+        grid-template-columns: 1fr;
+    }
+
+    input {
+        min-width: 100%;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="brand"><span>◈</span> SWENSON Mobile QA</div>
+
+<div class="sidebar-label">OVERVIEW</div>
+
+<a class="nav-item active" href="#overview">
+<span>▦</span><span class="nav-text">Dashboard</span>
+</a>
+
+<div class="sidebar-label">QUALITY CONTROL</div>
+
+<a class="nav-item" href="#issues">
+<span>🐞</span><span class="nav-text">Issues</span>
+</a>
+
+<a class="nav-item" href="#analytics">
+<span>▥</span><span class="nav-text">Analytics</span>
+</a>
+
+<div class="sidebar-label">TESTING MODULES</div>
+
+<a class="nav-item" href="#issues" onclick="setSource('DOM')">
+<span>▣</span><span class="nav-text">DOM Analyzer</span>
+</a>
+
+<a class="nav-item" href="#issues" onclick="setSource('VISUAL')">
+<span>◫</span><span class="nav-text">Visual QA</span>
+</a>
+
+<a class="nav-item" href="#issues" onclick="setSource('PERFORMANCE')">
+<span>◷</span><span class="nav-text">Performance</span>
+</a>
+
+<div class="sidebar-label">REPORTS</div>
+
+<a class="nav-item" href="#issues">
+<span>▤</span><span class="nav-text">Issue Register</span>
+</a>
+
+</aside>
+
+
+<!-- MAIN -->
+
+<main class="main">
+
+<header class="topbar">
+
+<div class="topbar-title">
+SWENSON Mobile QA / Overview
+</div>
+
+<div class="local-badge">● LOCAL TEST ENVIRONMENT</div>
+
+</header>
+
+
+<div class="content">
+
+<!-- OVERVIEW -->
+
+<section id="overview">
+
+<div class="page-heading">
+
+<div>
+<h1>QA Dashboard</h1>
+<div class="subtitle">
+Mobile Website Quality Assurance · Unified QA v2.0
+</div>
+</div>
+
+<div class="subtitle" id="reportDate"></div>
+
+</div>
+
+
+<!-- KPI -->
+
+<div class="kpis">
+
+<div class="kpi">
+<div class="kpi-icon">🐞</div>
+<div>
+<div class="kpi-label">Total Findings</div>
+<div class="kpi-value" id="totalKpi">0</div>
+</div>
+</div>
+
+<div class="kpi">
+<div class="kpi-icon">▣</div>
+<div>
+<div class="kpi-label">DOM Findings</div>
+<div class="kpi-value" id="domKpi">0</div>
+</div>
+</div>
+
+<div class="kpi">
+<div class="kpi-icon">◫</div>
+<div>
+<div class="kpi-label">Visual Findings</div>
+<div class="kpi-value" id="visualKpi">0</div>
+</div>
+</div>
+
+<div class="kpi">
+<div class="kpi-icon">◷</div>
+<div>
+<div class="kpi-label">Performance Errors</div>
+<div class="kpi-value" id="performanceKpi">0</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ANALYTICS -->
+
+<section id="analytics" class="analytics">
+
+<div class="panel">
+
+<div class="panel-title">Findings by Module</div>
+
+<div class="panel-subtitle">
+Количество зарегистрированных находок
+</div>
+
+<div id="sourceChart"></div>
+
+</div>
+
+
+<div class="panel">
+
+<div class="panel-title">Findings by Device</div>
+
+<div class="panel-subtitle">
+Распределение по мобильным профилям
+</div>
+
+<div id="deviceChart"></div>
+
+</div>
+
+</section>
+
+
+<!-- ISSUES -->
+
+<section id="issues" class="issues-panel">
+
+<div class="issues-heading">
+
+<div>
+<div class="panel-title">Bugs & Findings List</div>
+<div class="panel-subtitle">
+Единый реестр результатов автоматизированного тестирования
+</div>
+</div>
+
+<div>
+<button class="btn-secondary" onclick="setView('list')" id="listButton">
+☷ List
+</button>
+
+<button class="btn-secondary" onclick="setView('kanban')" id="kanbanButton">
+▦ Kanban
+</button>
+</div>
+
+</div>
+
+
+<div class="filters">
+
+<input
+    id="search"
+    type="search"
+    placeholder="Search findings..."
+    oninput="renderIssues()"
+>
+
+<select id="sourceFilter" onchange="renderIssues()">
+<option value="">All sources</option>
+<option value="DOM">DOM</option>
+<option value="VISUAL">VISUAL</option>
+<option value="PERFORMANCE">PERFORMANCE</option>
+</select>
+
+<select id="deviceFilter" onchange="renderIssues()">
+<option value="">All devices</option>
+<option value="iPhone 13">iPhone 13</option>
+<option value="iPhone 14">iPhone 14</option>
+<option value="Pixel 7">Pixel 7</option>
+<option value="Galaxy S9+">Galaxy S9+</option>
+<option value="iPad Mini">iPad Mini</option>
+</select>
+
+<select id="priorityFilter" onchange="renderIssues()">
+<option value="">All priorities</option>
+<option value="HIGH">HIGH</option>
+<option value="MEDIUM">MEDIUM</option>
+<option value="LOW">LOW</option>
+<option value="REVIEW">REVIEW</option>
+</select>
+
+<button class="btn-secondary" onclick="resetFilters()">
+Clear filters
+</button>
+
+<button class="btn-primary" onclick="exportCSV()">
+↓ Export CSV
+</button>
+
+</div>
+
+
+<div id="listView" class="table-wrap">
+
+<table>
+
+<thead>
+<tr>
+<th>Issue ID</th>
+<th>Source</th>
+<th>Device</th>
+<th>Category</th>
+<th>Element</th>
+<th>Description</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="issueBody"></tbody>
+
+</table>
+
+</div>
+
+
+<div id="kanbanView" class="kanban hidden"></div>
+
+<div class="subtitle" id="resultCount"
+     style="margin-top:16px">
+</div>
+
+</section>
+
+
+<div class="footer">
+SWENSON Mobile QA Framework · Dashboard v2.0 · Local only
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+
+<script>
+
+// ============================================================
+// DATA
+// ============================================================
+
+const issues = [{"id": "238D3EBD62CF", "source": "DOM", "device": "iPhone 13", "category": "OVERFLOW", "element": "TABLE", "description": "Element exceeds viewport right boundary", "severity": "HIGH", "priority": "HIGH", "status": "NEEDS_INSPECTION"}, {"id": "107B5452ECD1", "source": "DOM", "device": "iPhone 13", "category": "OVERFLOW", "element": "THEAD", "description": "Element exceeds viewport right boundary", "severity": "HIGH", "priority": "HIGH", "status": "NEEDS_INSPECTION"}, {"id": "0FCA1828F2E8", "source": "DOM", "device": "iPhone 13", "category": "OVERFLOW", "element": "TR", "description": "Element exceeds viewport right boundary", "severity": "HIGH", "priority": "HIGH", "status": "NEEDS_INSPECTION"}, {"id": "925D34163B4A", "source": "DOM", "device": "iPhone 13", "category": "OVERFLOW", "element": "TH", "description": "Element exceeds viewport right boundary", "severity": "HIGH", "priority": "HIGH", "status": "NEEDS_INSPECTION"}, {"id": "53D7C06D123C", "source": "DOM", "device": "iPhone 13", "category": "OVERFLOW", "element": "TBODY", "description": "Element exceeds viewport right boundary", "severity": "HIGH", "priority": "HIGH", "status": "NEEDS_INSPECTION"}, {"id": "11E3F244A230", "source": "DOM", "device": "iPhone 13", "category": "OVERFLOW", "element": "TD", "description": "Element exceeds viewport right boundary", "severity": "HIGH", "priority": "HIGH", "status": "NEEDS_INSPECTION"}, {"id": "B2BAC0DBA331", "source": "DOM", "device": "iPhone 13", "category": "BUTTON_SIZE", "element": "button", "description": "149.8 x 42.0 px", "severity": "MEDIUM", "priority": "MEDIUM", "status": "NEEDS_INSPECTION"}, {"id": "AF2B1E9408CA", "source": "DOM", "device": "iPhone 13", "category": "BUTTON_SIZE", "element": "input", "description": "0.0 x 0.0 px", "severity": "MEDIUM", "priority": "MEDIUM", "status": "NEEDS_INSPECTION"}, {"id": "518A4C402830", "source": "DOM", "device": "iPhone 13", "category": "BUTTON_SIZE", "element": "button", "description": "0.0 x 0.0 px", "severity": "MEDIUM", "priority": "MEDIUM", "status": "NEEDS_INSPECTION"}, {"id": "E8F7012E07E0", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "table", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "0DF9E3B39DAF", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "thead", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "1C09F8A4F699", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "tr", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "206DB134CA70", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=437.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "CD737FF6BBD1", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "C18DE281E7A0", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "tbody", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "B713C3F53C30", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=437.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "873BEA7319D4", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "64B39CE40A5F", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=534.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "A6958B88A83B", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=534.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "18A6A3E260A5", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=422.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "435C38069056", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=547.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "C7F80FCE0320", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=422.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "64D49C8D4D27", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=547.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "8C573EDAE345", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=481.1, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "F7435D637129", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=481.1, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "F3F62DCBD824", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=504.3, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "284CDE0CED39", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=504.3, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "47E633D51127", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=531.4, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "667F884C4BBA", "source": "VISUAL", "device": "iPhone 13", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=531.4, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "5C45C8A7A0E3", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "table", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "7F60278D79D5", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "thead", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "6F8A7F2C293F", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "tr", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "AC8CDAF612E3", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=437.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "8CE5E73EEF7D", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "08D58EE1E292", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "tbody", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "4CF60015AB07", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=437.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "3E78989568F9", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=656.0, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "F9A3B1B77865", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=534.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "D708C2292E44", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=534.8, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "CBE05ECA9826", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=422.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "ED409EADA0CC", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=547.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "0F79FE2EAB3A", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=422.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "9C44C6030FAC", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=547.2, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "820E522C0A6C", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=481.1, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "DBF918B48AAD", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=481.1, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "7C3AD86C45DD", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=504.3, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "D7C7551AE7A8", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=504.3, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "B67DE45C3069", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=531.4, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "8EB339A53A14", "source": "VISUAL", "device": "iPhone 14", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=531.4, viewport=390", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "46BAF85EC688", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "table", "description": "right=656.0, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "2E2F6AD1097B", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "thead", "description": "right=656.0, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "453D83C065CC", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "tr", "description": "right=656.0, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "10C480C02C4E", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=437.8, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "F822CFB9D99F", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=656.0, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "7AD0BB83E0E1", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "tbody", "description": "right=656.0, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "8DF08E17B315", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=437.8, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "0E5E868B60C0", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=656.0, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "9F609317D4F7", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=534.8, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "2BFF8583C8B3", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=534.8, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "2B003802387D", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=422.2, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "37EB12DF62C6", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=547.2, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "22EC8A29E178", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=422.2, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "E338657F6470", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=547.2, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "47695989BDC7", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=481.1, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "43A2A7613685", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=481.1, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "6E42B3AFD648", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=504.3, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "6C94EBA28F2B", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=504.3, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "B4479CB00097", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=531.4, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "F4D73539C326", "source": "VISUAL", "device": "Pixel 7", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=531.4, viewport=412", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "C894B500316B", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "table", "description": "right=656.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "18D4E24A648D", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "thead", "description": "right=656.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "7E9CBBC03C48", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "tr", "description": "right=656.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "364870611DCB", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=437.8, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "2E44FAE316B0", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=656.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "885C7E279039", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "tbody", "description": "right=656.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "E9EFC599CE50", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=437.8, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "2A14C668E6E9", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=656.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "ADEBCE3EA520", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=534.8, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "1DA8E973A2DF", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=534.8, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "68CCC494F619", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=422.2, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "526DFE329A96", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=547.2, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "34DD06463053", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=422.2, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "A78DF6675ACF", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=547.2, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "C73EF7A3AB93", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=481.1, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "27238E0D3739", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=481.1, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "467DFFC680A9", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=352.6, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "74259217FCC3", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=504.3, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "73A63C67167B", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=352.6, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "DD56D18AB456", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=504.3, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "6C0ED442F609", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=361.2, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "9669DA9490AD", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=531.4, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "80CA023AD1AF", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=361.2, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "1DFB0A57D2A3", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=531.4, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "CDAAE51792A7", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "th", "description": "right=382.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}, {"id": "C93F92A4BF3A", "source": "VISUAL", "device": "Galaxy S9+", "category": "ELEMENT_BOUNDS", "element": "td", "description": "right=382.0, viewport=320", "severity": "REVIEW", "priority": "REVIEW", "status": "NEEDS_INSPECTION"}];
+
+let currentView = "list";
+
+document.getElementById("reportDate").textContent =
+    "Report: " + new Date().toLocaleDateString("ru-RU");
+
+
+// ============================================================
+// KPI
+// ============================================================
+
+function countSource(source) {
+    return issues.filter(x => x.source === source).length;
+}
+
+document.getElementById("totalKpi").textContent = issues.length;
+document.getElementById("domKpi").textContent = countSource("DOM");
+document.getElementById("visualKpi").textContent = countSource("VISUAL");
+document.getElementById("performanceKpi").textContent =
+    countSource("PERFORMANCE");
+
+
+// ============================================================
+// CHARTS
+// ============================================================
+
+function drawBars(containerId, data, cssClass) {
+
+    const container = document.getElementById(containerId);
+
+    const values = Object.entries(data);
+
+    const max = Math.max(
+        1,
+        ...values.map(x => x[1])
+    );
+
+    container.innerHTML = values.map(([name, value]) => {
+
+        const width = value / max * 100;
+
+        return `
+        <div class="bar-row">
+            <div class="bar-heading">
+                <span>${escapeHTML(name)}</span>
+                <strong>${value}</strong>
+            </div>
+            <div class="bar-track">
+                <div class="bar-fill ${cssClass}"
+                     style="width:${width}%"></div>
+            </div>
+        </div>
+        `;
+
+    }).join("");
+
+    if (!values.length) {
+        container.innerHTML =
+            '<div class="empty">Нет данных</div>';
+    }
+}
+
+const sourceData = {};
+
+issues.forEach(x => {
+    sourceData[x.source] =
+        (sourceData[x.source] || 0) + 1;
+});
+
+const deviceData = {};
+
+issues.forEach(x => {
+    deviceData[x.device] =
+        (deviceData[x.device] || 0) + 1;
+});
+
+drawBars("sourceChart", sourceData, "");
+drawBars("deviceChart", deviceData, "visual");
+
+
+// ============================================================
+// HELPERS
+// ============================================================
+
+function escapeHTML(value) {
+
+    return String(value ?? "").replace(
+        /[&<>"']/g,
+        char => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        })[char]
+    );
+}
+
+function sourceBadge(source) {
+
+    return `<span class="pill pill-${source.toLowerCase()}">
+        ${escapeHTML(source)}
+    </span>`;
+}
+
+function priorityBadge(priority) {
+
+    return `<span class="pill pill-${priority.toLowerCase()}">
+        ${escapeHTML(priority)}
+    </span>`;
+}
+
+
+// ============================================================
+// FILTERING
+// ============================================================
+
+function filteredIssues() {
+
+    const search =
+        document.getElementById("search").value.toLowerCase();
+
+    const source =
+        document.getElementById("sourceFilter").value;
+
+    const device =
+        document.getElementById("deviceFilter").value;
+
+    const priority =
+        document.getElementById("priorityFilter").value;
+
+    return issues.filter(x => {
+
+        const searchText = [
+            x.id,
+            x.source,
+            x.device,
+            x.category,
+            x.element,
+            x.description
+        ].join(" ").toLowerCase();
+
+        return (
+            (!search || searchText.includes(search)) &&
+            (!source || x.source === source) &&
+            (!device || x.device === device) &&
+            (!priority || x.priority === priority)
+        );
+    });
+}
+
+
+// ============================================================
+// LIST VIEW
+// ============================================================
+
+function renderIssues() {
+
+    const data = filteredIssues();
+
+    const body = document.getElementById("issueBody");
+
+    body.innerHTML = data.map(x => `
+
+        <tr>
+            <td><strong>${escapeHTML(x.id)}</strong></td>
+            <td>${sourceBadge(x.source)}</td>
+            <td>${escapeHTML(x.device)}</td>
+            <td>${escapeHTML(x.category)}</td>
+            <td>${escapeHTML(x.element)}</td>
+            <td>${escapeHTML(x.description)}</td>
+            <td>${priorityBadge(x.priority)}</td>
+            <td>${escapeHTML(x.status)}</td>
+        </tr>
+
+    `).join("");
+
+    if (!data.length) {
+
+        body.innerHTML = `
+            <tr>
+                <td colspan="8" class="empty">
+                    No matching findings
+                </td>
+            </tr>
+        `;
+    }
+
+    document.getElementById("resultCount").textContent =
+        `Showing ${data.length} of ${issues.length} findings`;
+
+    renderKanban(data);
+}
+
+
+// ============================================================
+// KANBAN VIEW
+// ============================================================
+
+function renderKanban(data) {
+
+    const priorities = ["HIGH", "MEDIUM", "LOW", "REVIEW"];
+
+    document.getElementById("kanbanView").innerHTML =
+        priorities.map(priority => {
+
+            const group = data.filter(
+                x => x.priority === priority
+            );
+
+            return `
+
+            <div class="kanban-column">
+
+                <strong>
+                    ${priority} (${group.length})
+                </strong>
+
+                ${group.map(x => `
+
+                    <div class="kanban-card">
+                        <strong>${escapeHTML(x.category)}</strong>
+                        ${escapeHTML(x.description)}
+                        <p>${escapeHTML(x.device)}</p>
+                        <small>${escapeHTML(x.id)}</small>
+                    </div>
+
+                `).join("")}
+
+            </div>
+
+            `;
+
+        }).join("");
+}
+
+
+// ============================================================
+// VIEW SWITCHING
+// ============================================================
+
+function setView(view) {
+
+    currentView = view;
+
+    document.getElementById("listView")
+        .classList.toggle("hidden", view !== "list");
+
+    document.getElementById("kanbanView")
+        .classList.toggle("hidden", view !== "kanban");
+
+    document.getElementById("listButton")
+        .classList.toggle("btn-active", view === "list");
+
+    document.getElementById("kanbanButton")
+        .classList.toggle("btn-active", view === "kanban");
+}
+
+function setSource(source) {
+
+    document.getElementById("sourceFilter").value = source;
+    renderIssues();
+}
+
+function resetFilters() {
+
+    document.getElementById("search").value = "";
+    document.getElementById("sourceFilter").value = "";
+    document.getElementById("deviceFilter").value = "";
+    document.getElementById("priorityFilter").value = "";
+
+    renderIssues();
+}
+
+
+// ============================================================
+// CSV EXPORT
+// ============================================================
+
+function exportCSV() {
+
+    const data = filteredIssues();
+
+    const columns = [
+        "id",
+        "source",
+        "device",
+        "category",
+        "element",
+        "description",
+        "severity",
+        "priority",
+        "status"
+    ];
+
+    const quote = value =>
+        '"' + String(value ?? "").replace(/"/g, '""') + '"';
+
+    const rows = [
+        columns.join(";"),
+        ...data.map(x =>
+            columns.map(key => quote(x[key])).join(";")
+        )
+    ];
+
+    const blob = new Blob(
+        ["\uFEFF" + rows.join("\r\n")],
+        {type: "text/csv;charset=utf-8"}
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "mephi_qa_findings.csv";
+    link.click();
+
+    URL.revokeObjectURL(url);
+}
+
+
+// ============================================================
+// INITIALIZATION
+// ============================================================
+
+renderIssues();
+
+setView("list");
+
+</script>
+
+</body>
+</html>

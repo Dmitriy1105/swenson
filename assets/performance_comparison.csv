@@ -1,0 +1,6 @@
+﻿device,viewport,repetitions,ttfb_median_ms,ttfb_p95_ms,dom_median_ms,dom_p95_ms,load_median_ms,load_p95_ms,transfer_median_kb,requests_median,js_errors,network_errors,http_errors
+iPhone 13,390x664,3,311.8,316.8,1006.2,1201.4,1006.6,1201.6,29.92,1,0,0,0
+iPhone 14,390x664,3,304.7,623.5,955.4,1046.5,955.5,1046.8,29.92,1,0,0,0
+Pixel 7,412x839,3,598.3,1599.1,1697.1,2275.2,1697.4,2275.8,29.92,1,0,0,0
+Galaxy S9+,320x658,3,606.3,608.7,1316.1,3258.0,1316.2,3258.2,29.92,1,0,0,0
+iPad Mini,768x1024,3,289.9,309.2,8123.1,8642.1,8123.3,8642.3,29.92,2,0,0,0
