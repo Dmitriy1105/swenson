@@ -1,7 +1,7 @@
 {
     "project": "SWENSON Mobile QA",
     "dashboard_version": "1.0",
-    "timestamp": "2026-12-05T22:34:49.913036",
+    "timestamp": "2026-12-05T23:21:52.243495",
     "source": "REAL_WEBSITE",
     "dom_findings": 0,
     "visual_findings": 0,
@@ -9,5 +9,18 @@
     "devices_tested": 5,
     "evidence_images": 0,
     "performance_errors": 0,
+    "image_navigation_audit": {
+        "devices_tested": 5,
+        "total_images": 60,
+        "failed_images": 5,
+        "pending_images": 42
+    },
+    "test_method": "Chromium + Playwright device emulation",
+    "physical_devices_tested": false,
+    "limitations": [
+        "Профили устройств эмулируются в Chromium; физические устройства не тестировались.",
+        "Результаты не подтверждают поведение Safari на iOS или нативного Chrome на Android.",
+        "Нулевое число найденных дефектов не является доказательством отсутствия всех проблем."
+    ],
     "dashboard_file": "C:\\apex\\APEX\\МИФИ\\СНО\\betta_test\\SWENSON_Mobile_QA\\unified_qa\\dashboard\\SWENSON_Mobile_QA_Dashboard_RU.html"
 }

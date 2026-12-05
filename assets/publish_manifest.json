@@ -1,72 +1,57 @@
 {
     "project": "SWENSON Mobile QA",
-    "version": "2.0",
+    "version": "2.1",
     "target_url": "https://dmitriy1105.github.io/swenson/",
     "test_source": "REAL_WEBSITE",
-    "published_at_utc": "2026-12-05T19:39:40.824790+00:00",
+    "published_at_utc": "2026-12-05T20:21:52.478844+00:00",
     "repository": "Dmitriy1105/swenson",
     "branch": "main",
     "assets_directory": "assets",
     "files": [
         {
-            "path": "assets/assets/Galaxy_S9plus_annotated.png",
-            "size_bytes": 65559,
-            "sha256": "58ace00f4f63344500ca2d008140d56d6c67689eb1a8055a5f5df3651600217d"
-        },
-        {
-            "path": "assets/assets/Pixel_7_annotated.png",
-            "size_bytes": 84720,
-            "sha256": "4a441e479a6fd72e5e8f6fd1e3615266dbb78ac2478b6a341f35f1afbb2c2d2e"
-        },
-        {
-            "path": "assets/assets/iPhone_13_annotated.png",
-            "size_bytes": 72072,
-            "sha256": "e4d28c9a41b03457936b96cd82bd991c6ac7c0ae196a90d19e10302cee8642e5"
-        },
-        {
-            "path": "assets/assets/iPhone_14_annotated.png",
-            "size_bytes": 72070,
-            "sha256": "3480248b4addf1404e68bb837b2c7c049983ff889c1f268e5da405a8d065d24e"
-        },
-        {
             "path": "assets/developer_defect_report.json",
             "size_bytes": 1110,
-            "sha256": "074a2fce182218cd4159ae4d3ca54bcd1febf3275ed7858ebe7902f0adc7e2e5"
+            "sha256": "33a555b69965c49a6445b72369fc96a299e7fbd39c1e46d02893e15accf9a0c2"
         },
         {
             "path": "assets/dom_analyzer_summary.json",
-            "size_bytes": 514,
-            "sha256": "ea1f0e639bd915b23e0b3fb3ce3843b6e172e7d2e4c60d85486c53e8399f7fec"
+            "size_bytes": 3939,
+            "sha256": "83e7c43cdf9cd877dfb9b54fcdd226cfd6745881dda0f64cf20d676929cc6abb"
+        },
+        {
+            "path": "assets/dom_structure_audit.json",
+            "size_bytes": 73275,
+            "sha256": "2735e958e17f6be4888be5994ac61f4b4ec11fcef69d4f11111d010587f64abc"
         },
         {
             "path": "assets/mobile_dom_issues.csv",
-            "size_bytes": 42,
-            "sha256": "2d928bfb5fb8983779af2e91f5f75033eae4a1f315167014970b1d8483555575"
+            "size_bytes": 49,
+            "sha256": "87f5a094d10f768580a3120d3dd811cdf95e0652a0e9fd39806f70e34d62fe56"
         },
         {
             "path": "assets/performance_comparison.csv",
             "size_bytes": 540,
-            "sha256": "a5b8a676bf3d4945587e0ab38b39d67e4fec59a509e1dbc15722581cc1fbff39"
+            "sha256": "a868ea706396e66d98ea9ab8d5bf4c6442a3d692d8531351c3e2e36fe12ed2df"
         },
         {
             "path": "assets/performance_raw_measurements.json",
-            "size_bytes": 15627,
-            "sha256": "1307659672cf4c029129069b22845c7a742edd42e48e1a0f6740abc2976045e5"
+            "size_bytes": 15604,
+            "sha256": "03d45047fe01568818b866b7ec09ff0ffaa9873e1d7d5dce53102ba49e87a072"
         },
         {
             "path": "assets/performance_report.json",
-            "size_bytes": 20962,
-            "sha256": "de85a29a14a2b697abfdca8e3ff1ec3a659e2f40cf45f8f8a6bf2ab45d70ae13"
+            "size_bytes": 20941,
+            "sha256": "94e8a972eace1044c4b67987b32b3d710212056b1e0352215414530af92d0d15"
         },
         {
             "path": "assets/unified_qa_dashboard.html",
             "size_bytes": 9499,
-            "sha256": "d82147cdbcae4afd0a845a4ed24ab26f7384f9e03382e498b926c69ab327384c"
+            "sha256": "8e54c4be8817ddf23f17a9a680d8e2fe135880d8ba54233209c55877d0139d51"
         },
         {
             "path": "assets/unified_qa_dashboard_summary.json",
-            "size_bytes": 462,
-            "sha256": "9f8a5ee798e7797da265710c7bb928d56940965e5166ba7560267a7ecae16c3d"
+            "size_bytes": 1226,
+            "sha256": "30d1f3171ab691bf9f831a32c5614579f014ab2d5a53fc48e4cf86101df97e99"
         },
         {
             "path": "assets/unified_qa_evidence.json",
@@ -81,7 +66,7 @@
         {
             "path": "assets/unified_qa_report.json",
             "size_bytes": 1900,
-            "sha256": "ab546b3827fbe5f090b451d935c63d7a595de67dda0bc1ec578c3bc679516cd1"
+            "sha256": "ec2766eb3af83e01a6a35fd74de7c3a7a98e116434e79c67c0e615fb28f28c7a"
         },
         {
             "path": "assets/visual_qa_issues.csv",
@@ -91,7 +76,7 @@
         {
             "path": "assets/visual_qa_report.json",
             "size_bytes": 5727,
-            "sha256": "34287844e4440e076805cd632e122486c6f33e0c5a6229b4614e84a26f91d69e"
+            "sha256": "ba3c5831ace51f331c96bb062580b7957fa897ae9fb82ccffeebad3ed406cd76"
         }
     ]
 }

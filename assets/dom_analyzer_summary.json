@@ -1,15 +1,124 @@
 {
     "project": "SWENSON Mobile QA",
     "module": "Mobile DOM Analyzer",
-    "version": "1.1",
-    "overflow_detection": "visible uncontained elements only; horizontal scroll containers excluded",
-    "timestamp": "2026-12-05T22:34:05.573599",
-    "device": "iPhone 13",
+    "version": "2.0",
+    "timestamp": "2026-12-05T23:21:02.440170",
     "test_source": "REAL_WEBSITE",
     "target_url": "https://dmitriy1105.github.io/swenson/",
-    "dom_elements": 1034,
+    "devices_tested": [
+        "iPhone 13",
+        "iPhone 14",
+        "Pixel 7",
+        "Galaxy S9+",
+        "iPad Mini"
+    ],
+    "devices": {
+        "iPhone 13": {
+            "dom_elements": 1034,
+            "visible_elements": 662,
+            "viewport_width": 390,
+            "document_width": 390,
+            "page_horizontal_overflow": false,
+            "overflow_count": 0,
+            "typography_count": 0,
+            "small_controls_count": 0,
+            "issues_count": 0
+        },
+        "iPhone 14": {
+            "dom_elements": 1034,
+            "visible_elements": 662,
+            "viewport_width": 390,
+            "document_width": 390,
+            "page_horizontal_overflow": false,
+            "overflow_count": 0,
+            "typography_count": 0,
+            "small_controls_count": 0,
+            "issues_count": 0
+        },
+        "Pixel 7": {
+            "dom_elements": 1034,
+            "visible_elements": 662,
+            "viewport_width": 412,
+            "document_width": 412,
+            "page_horizontal_overflow": false,
+            "overflow_count": 0,
+            "typography_count": 0,
+            "small_controls_count": 0,
+            "issues_count": 0
+        },
+        "Galaxy S9+": {
+            "dom_elements": 1034,
+            "visible_elements": 662,
+            "viewport_width": 320,
+            "document_width": 320,
+            "page_horizontal_overflow": false,
+            "overflow_count": 0,
+            "typography_count": 0,
+            "small_controls_count": 0,
+            "issues_count": 0
+        },
+        "iPad Mini": {
+            "dom_elements": 1034,
+            "visible_elements": 662,
+            "viewport_width": 768,
+            "document_width": 768,
+            "page_horizontal_overflow": false,
+            "overflow_count": 0,
+            "typography_count": 0,
+            "small_controls_count": 0,
+            "issues_count": 0
+        }
+    },
+    "dom_elements_total_records": 5170,
     "overflow_count": 0,
     "typography_count": 0,
     "small_controls_count": 0,
-    "issues_count": 0
+    "issues_count": 0,
+    "images_navigation_audit": {
+        "iPhone 13": {
+            "image_count": 12,
+            "loaded_images": 3,
+            "failed_images": 1,
+            "pending_images": 8,
+            "navigation_count": 0,
+            "visible_navigation_links": 0
+        },
+        "iPhone 14": {
+            "image_count": 12,
+            "loaded_images": 3,
+            "failed_images": 1,
+            "pending_images": 8,
+            "navigation_count": 0,
+            "visible_navigation_links": 0
+        },
+        "Pixel 7": {
+            "image_count": 12,
+            "loaded_images": 3,
+            "failed_images": 1,
+            "pending_images": 8,
+            "navigation_count": 0,
+            "visible_navigation_links": 0
+        },
+        "Galaxy S9+": {
+            "image_count": 12,
+            "loaded_images": 3,
+            "failed_images": 1,
+            "pending_images": 8,
+            "navigation_count": 0,
+            "visible_navigation_links": 0
+        },
+        "iPad Mini": {
+            "image_count": 12,
+            "loaded_images": 1,
+            "failed_images": 1,
+            "pending_images": 10,
+            "navigation_count": 0,
+            "visible_navigation_links": 0
+        }
+    },
+    "limitations": [
+        "Device profiles are Chromium emulations, not physical devices.",
+        "44 CSS px is a diagnostic target-area threshold, not a universal compliance verdict.",
+        "Findings require manual confirmation."
+    ]
 }
