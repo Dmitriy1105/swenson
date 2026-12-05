@@ -125,6 +125,34 @@ th{font-weight:750}
 #stairsPanel .rule-card{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
 #stairsPanel .rule-card p{margin:7px 0}
 @media(max-width:600px){#stairsPanel .stair-type-grid{grid-template-columns:1fr}}
+
+/* Мобильная навигация по подразделам */
+.mobile-guide-nav{display:none}
+@media(max-width:850px){
+ .layout{grid-template-columns:minmax(0,1fr)}
+ .side{display:none}
+ .mobile-guide-nav{display:block;position:sticky;top:0;z-index:20;margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 12px rgba(23,43,77,.10)}
+ .mobile-guide-nav summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;cursor:pointer;color:var(--navy);font-weight:750}
+ .mobile-guide-nav summary::-webkit-details-marker{display:none}
+ .mobile-guide-nav summary:after{content:"⌄";font-size:1.2rem;color:var(--blue);margin-left:auto}
+ .mobile-guide-nav[open] summary:after{content:"⌃"}
+ .mobile-nav-current{font-size:.82rem;font-weight:650;color:#fff;background:var(--navy);padding:4px 9px;border-radius:20px}
+ .mobile-guide-links{max-height:min(58vh,440px);overflow:auto;border-top:1px solid var(--line);padding:8px 12px 12px}
+ .mobile-guide-links a{display:block;padding:10px 8px;color:#1c5c95;text-decoration:none;border-bottom:1px solid #edf1f5;line-height:1.35}
+ .mobile-guide-links a:last-child{border-bottom:0}
+ .mobile-guide-links a:active,.mobile-guide-links a:focus{background:var(--pale);outline:2px solid #b9d8f2;border-radius:6px}
+ .area-switch{position:sticky;top:0;z-index:21;margin-bottom:10px}
+ .mobile-guide-nav{top:58px}
+}
+@media(max-width:560px){
+ .wrap{padding-left:14px;padding-right:14px}
+ header{padding:28px 0 30px}
+ header p{font-size:1rem;line-height:1.5}
+ .area-switch{margin-left:-2px;margin-right:-2px;padding:4px}
+ .area-tab{min-height:44px;font-size:1rem}
+ .mobile-guide-nav summary{min-height:48px}
+ .mobile-guide-links a{font-size:.95rem}
+}
 </style>
 </head>
 <body>
@@ -142,6 +170,13 @@ th{font-weight:750}
  <button type="button" class="area-tab active" id="areaRoofTab" role="tab" aria-selected="true" aria-controls="roofPanel">Кровля</button>
  <button type="button" class="area-tab" id="areaStairsTab" role="tab" aria-selected="false" aria-controls="stairsPanel">Лестницы</button>
 </div>
+<details class="mobile-guide-nav" id="mobileGuideNav">
+ <summary><span>Навигация по разделу</span><span class="mobile-nav-current" id="mobileNavCurrent">Кровля</span></summary>
+ <div class="mobile-guide-links" id="mobileGuideLinks">
+  <div id="mobileRoofLinks"></div>
+  <div id="mobileStairsLinks" hidden></div>
+ </div>
+</details>
 <div class="layout">
 <article>
 <div id="roofPanel" class="area-panel" role="tabpanel" aria-labelledby="roofTab">
@@ -628,6 +663,25 @@ th{font-weight:750}
  const roofTab=document.getElementById('roofTab'),stairsTab=document.getElementById('stairsTab');
  const areaRoofTab=document.getElementById('areaRoofTab'),areaStairsTab=document.getElementById('areaStairsTab');
  const roofPanel=document.getElementById('roofPanel'),stairsPanel=document.getElementById('stairsPanel');
+ const mobileRoofLinks=document.getElementById('mobileRoofLinks');
+ const mobileStairsLinks=document.getElementById('mobileStairsLinks');
+ const mobileNav=document.getElementById('mobileGuideNav');
+ const mobileNavCurrent=document.getElementById('mobileNavCurrent');
+ function refreshMobileLinks(area){
+  const source=document.getElementById(area==='roof'?'roofNav':'stairsNav');
+  const target=area==='roof'?mobileRoofLinks:mobileStairsLinks;
+  target.innerHTML='';
+  source.querySelectorAll('a[href]').forEach(function(link){
+   const copy=document.createElement('a');
+   copy.href=link.getAttribute('href');copy.textContent=link.textContent;
+   copy.addEventListener('click',function(){mobileNav.open=false;});
+   target.appendChild(copy);
+  });
+  mobileRoofLinks.hidden=area!=='roof';
+  mobileStairsLinks.hidden=area!=='stairs';
+  mobileNavCurrent.textContent=area==='roof'?'Кровля':'Лестницы';
+ }
+ refreshMobileLinks('roof');
  function selectArea(area){
   const roof=area==='roof';
   roofPanel.hidden=!roof;stairsPanel.hidden=roof;
@@ -637,6 +691,7 @@ th{font-weight:750}
   [stairsTab,areaStairsTab].forEach(el=>el.classList.toggle('active',!roof));
   roofTab.setAttribute('aria-pressed',String(roof));stairsTab.setAttribute('aria-pressed',String(!roof));
   areaRoofTab.setAttribute('aria-selected',String(roof));areaStairsTab.setAttribute('aria-selected',String(!roof));
+  refreshMobileLinks(area);
   window.scrollTo({top:0,behavior:'smooth'});
  }
  [roofTab,areaRoofTab].forEach(el=>el.addEventListener('click',()=>selectArea('roof')));
