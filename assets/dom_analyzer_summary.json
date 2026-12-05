@@ -1,0 +1,15 @@
+{
+    "project": "SWENSON Mobile QA",
+    "module": "Mobile DOM Analyzer",
+    "version": "1.1",
+    "overflow_detection": "visible uncontained elements only; horizontal scroll containers excluded",
+    "timestamp": "2026-12-05T22:34:05.573599",
+    "device": "iPhone 13",
+    "test_source": "REAL_WEBSITE",
+    "target_url": "https://dmitriy1105.github.io/swenson/",
+    "dom_elements": 1034,
+    "overflow_count": 0,
+    "typography_count": 0,
+    "small_controls_count": 0,
+    "issues_count": 0
+}

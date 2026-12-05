@@ -1,0 +1,13 @@
+{
+    "project": "SWENSON Mobile QA",
+    "dashboard_version": "1.0",
+    "timestamp": "2026-12-05T22:34:49.913036",
+    "source": "REAL_WEBSITE",
+    "dom_findings": 0,
+    "visual_findings": 0,
+    "unique_defects": 0,
+    "devices_tested": 5,
+    "evidence_images": 0,
+    "performance_errors": 0,
+    "dashboard_file": "C:\\apex\\APEX\\МИФИ\\СНО\\betta_test\\SWENSON_Mobile_QA\\unified_qa\\dashboard\\SWENSON_Mobile_QA_Dashboard_RU.html"
+}
